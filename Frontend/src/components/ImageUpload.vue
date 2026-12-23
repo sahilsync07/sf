@@ -38,7 +38,7 @@ export default {
       uploading: false,
       uploadError: null,
       uploadedImageUrl: null,
-      cloudinary: new Cloudinary({ cloud: { cloudName: "dg365ewal" } }),
+      cloudinary: new Cloudinary({ cloud: { cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || "dslzkpvlm" } }),
     };
   },
   methods: {
@@ -52,9 +52,11 @@ export default {
       try {
         const formData = new FormData();
         formData.append("file", this.file);
-        formData.append("upload_preset", "sbe-stock");
+        const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || "dslzkpvlm";
+        const uploadPreset = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || "sf-stock";
+        formData.append("upload_preset", uploadPreset);
         const response = await fetch(
-          "https://api.cloudinary.com/v1_1/dg365ewal/image/upload",
+          `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`,
           {
             method: "POST",
             body: formData,

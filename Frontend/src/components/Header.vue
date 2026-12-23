@@ -13,9 +13,21 @@
 
       <!-- Center: Logo (Absolute) -->
       <div class="absolute left-1/2 top-safe -translate-x-1/2 flex flex-col items-center justify-center pointer-events-none w-full max-w-[60%]">
-          <div @click="$emit('admin-toggle')" class="flex items-center gap-1.5 justify-center w-full pointer-events-auto cursor-pointer">
-            <span class="text-lg font-black tracking-tighter text-slate-900 truncate">SF</span>
-            <span class="text-[10px] font-bold text-slate-500 tracking-widest uppercase bg-slate-100 px-1.5 py-0.5 rounded-sm shrink-0">Srikakulam</span>
+          <div 
+            @mousedown="logoStartPress"
+            @mouseup="logoEndPress"
+            @mouseleave="logoCancelPress"
+            @touchstart.prevent="logoStartPress"
+            @touchend.prevent="logoEndPress"
+            @touchcancel="logoCancelPress"
+            @contextmenu.prevent
+            class="flex items-center gap-1.5 justify-center w-full pointer-events-auto cursor-pointer select-none"
+          >
+            <img 
+              :src="`${baseUrl}assets/logo.png`" 
+              alt="SF Logo" 
+              class="h-7 w-7 object-contain rounded-lg shadow-xs" 
+            />
           </div>
           <span v-if="lastSyncFormatted" class="text-[10px] text-slate-500 font-bold tracking-tight mt-0.5 whitespace-nowrap">
              Last Synced: {{ lastSyncFormatted }}
@@ -74,6 +86,8 @@
 import { computed } from 'vue';
 import { Menu, ShoppingBag, Search, ShieldCheck } from 'lucide-vue-next';
 
+const baseUrl = import.meta.env.BASE_URL || '/';
+
 const props = defineProps({
   cartItemCount: {
     type: Number,
@@ -93,7 +107,32 @@ const props = defineProps({
   }
 });
 
-const emit = defineEmits(['menu-click', 'cart-click', 'search-change', 'admin-toggle']);
+const emit = defineEmits(['menu-click', 'cart-click', 'search-change', 'admin-toggle', 'go-home']);
+
+// --- Long Press Logic for Logo ---
+// Single tap → Home, Long press (600ms) → Admin Login
+let logoPressTimer = null;
+let logoDidLongPress = false;
+
+const logoStartPress = () => {
+    logoDidLongPress = false;
+    logoPressTimer = setTimeout(() => {
+        logoDidLongPress = true;
+        emit('admin-toggle');
+        if (navigator.vibrate && navigator.userActivation && navigator.userActivation.hasBeenActive) navigator.vibrate(50);
+    }, 600);
+};
+
+const logoEndPress = () => {
+    clearTimeout(logoPressTimer);
+    if (!logoDidLongPress) {
+        emit('go-home');
+    }
+};
+
+const logoCancelPress = () => {
+    clearTimeout(logoPressTimer);
+};
 
 const lastSyncFormatted = computed(() => {
     if (!props.lastSyncTime) return null;

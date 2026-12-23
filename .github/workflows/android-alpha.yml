@@ -1,7 +1,9 @@
 name: Build and Release Android App (Alpha)
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Build and Release Android App (Internal)"]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -12,6 +14,7 @@ concurrency:
 jobs:
   build-android:
     runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     permissions:
       contents: write
 
@@ -59,7 +62,28 @@ jobs:
         working-directory: Frontend/android
         run: chmod +x ./gradlew && ./gradlew bundleRelease
 
+      - name: Cooldown buffer to avoid Play Store track collision
+        run: |
+          echo "Waiting 60s cooldown buffer to ensure previous Google Play edit session is fully closed..."
+          sleep 60
+
       - name: Upload to Play Store (Alpha)
+        id: upload_alpha
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1.1.3
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
+          packageName: com.sf.stock.app
+          releaseFiles: Frontend/android/app/build/outputs/bundle/release/app-release.aab
+          track: alpha
+          status: completed
+
+      - name: Retry Upload to Play Store (Alpha)
+        if: steps.upload_alpha.outcome == 'failure'
+        run: sleep 45
+
+      - name: Re-attempt Upload to Play Store (Alpha)
+        if: steps.upload_alpha.outcome == 'failure'
         uses: r0adkll/upload-google-play@v1.1.3
         with:
           serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}

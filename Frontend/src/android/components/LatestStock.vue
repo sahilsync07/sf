@@ -9,7 +9,7 @@
         </button>
         <div>
           <h1 class="text-lg font-black tracking-tight">Latest Stock</h1>
-          <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Sri Brundabana Enterprises</p>
+          <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Shree Footwear</p>
         </div>
       </div>
       <div class="flex flex-col items-end gap-1">
@@ -158,8 +158,12 @@ import { Filesystem, Directory } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
 import { jsPDF } from 'jspdf';
 import axios from 'axios';
+import { generateBrandSummaryImage } from '../../utils/generateBrandSummaryImage.js';
 
-const STORAGE_KEY = 'sbe_latest_stock';
+const STORAGE_KEY = 'sf_latest_stock';
+
+// Separator image: 'Old stock ends here / New stocks start'
+const OLD_STOCK_SEPARATOR_URL = 'https://res.cloudinary.com/dg365ewal/image/upload/v1779506378/Old_stock_ends_here_oc3rh7.png';
 
 const GROUPS = [
   { folder: 'Cubix', brands: ['CUBIX', 'CUBIX 2'], onlyWithPhotos: true, minQty: 6, icon: '👟' },
@@ -527,6 +531,15 @@ export default {
             this.globalDone++;
           });
 
+          // Prepend Dynamic Brand Summary Cover as first image
+          const groupProducts = (this.stockData || [])
+            .filter((g) => config.brands.some((tb) => tb.toLowerCase() === g.groupName.toLowerCase()))
+            .flatMap((g) => g.products || []);
+          const separatorUri = await this.saveSeparatorImage(config.folder, groupProducts);
+          if (separatorUri) {
+            fileUris.unshift(separatorUri);
+          }
+
           if (fileUris.length > 0) {
             this.downloadedGroups.push({ folder: config.folder, icon: config.icon, fileUris });
           }
@@ -588,6 +601,25 @@ export default {
       this.toastMessage = msg;
       this.showToast = true;
       setTimeout(() => this.showToast = false, 4000);
+    },
+
+    async saveSeparatorImage(folderPrefix, products = []) {
+      try {
+        const summaryImg = await generateBrandSummaryImage({
+          groupLabel: folderPrefix,
+          products: products,
+        });
+        const fileName = `ls_${folderPrefix.replace(/[^a-zA-Z0-9]/g, '_')}_000_summary.jpg`;
+        const saved = await Filesystem.writeFile({
+          path: fileName,
+          data: summaryImg.base64,
+          directory: Directory.Data,
+        });
+        return saved.uri;
+      } catch (e) {
+        console.error('Failed to generate dynamic summary image in LatestStock:', e);
+        return null;
+      }
     }
   }
 };

@@ -1,21 +1,5 @@
 <template>
-  <div class="min-h-screen relative">
-    <!-- Global Persistent App Layout -->
-    <DesktopToolbar
-      :loading="stockLoading"
-      :is-caching-images="isCaching"
-      :show-side-panel="showSidePanel"
-      :show-cart="showCart"
-      :company-name="companyName"
-      :cloud-name="cloudName"
-      :hide-mobile-bottom-bar="hideMobileBottomBar"
-      @toggleSidebar="toggleSidebar"
-      @toggleCart="toggleCart"
-      @updateStockData="updateStockData"
-      @promptAdminLogin="showAdminModal = true"
-      @cacheImages="handleCacheImages"
-      @refreshData="refreshStockData"
-    />
+  <div class="min-h-screen relative w-full max-w-full overflow-x-hidden">
 
     <BrandsSidebar
       :show-side-panel="showSidePanel"
@@ -40,6 +24,14 @@
        @login="handleAdminLogin"
     />
 
+    <GitHubSyncModal
+       :show="showGitHubSyncModal"
+       @close="showGitHubSyncModal = false"
+    />
+
+    <GitHubTokenModal />
+    <ToastContainer />
+
     <!-- Order Details Modal -->
     <OrderModal
        :show="showOrderDetailsModal"
@@ -54,7 +46,7 @@
 </template>
 
 <script setup>
-import { onMounted, ref, computed, defineAsyncComponent } from 'vue';
+import { onMounted, ref, computed, defineAsyncComponent, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { Capacitor } from '@capacitor/core';
 import { AppUpdate } from '@capawesome/capacitor-app-update';
@@ -62,16 +54,17 @@ import { toast } from 'vue3-toastify';
 import { storeToRefs } from 'pinia';
 
 import AdminLoginModal from './components/StockTable/AdminLoginModal.vue';
-import DesktopToolbar from './components/StockTable/DesktopToolbar.vue';
 import BrandsSidebar from './components/StockTable/BrandsSidebar.vue';
 import CartSidebar from './components/StockTable/CartSidebar.vue';
 
-// Use same async import for OrderModal
+// Use same async import for Modals
 const OrderModal = defineAsyncComponent(() => import('./components/StockTable/OrderModal.vue'));
+const GitHubSyncModal = defineAsyncComponent(() => import('./components/StockTable/GitHubSyncModal.vue'));
+const GitHubTokenModal = defineAsyncComponent(() => import('./components/StockTable/GitHubTokenModal.vue'));
+import ToastContainer from './components/Common/ToastContainer.vue';
 
 import { useAppStore } from './stores/appStore';
 import { useAdmin } from './composables/useAdmin';
-import { performDeltaSync } from './utils/nativeCache';
 import { setupDailySyncNotification } from './utils/notifications';
 import { useStockData } from './composables/useStockData';
 import { useCart } from './composables/useCart';
@@ -83,10 +76,28 @@ const route = useRoute();
 const router = useRouter();
 
 const appStore = useAppStore();
-const { stockData, config, searchQuery } = storeToRefs(appStore);
+const { stockData, config, searchQuery, showSidePanel, showCart, showLanding, showAdminModal, showGitHubSyncModal } = storeToRefs(appStore);
+
+watch(() => route.query, async (query) => {
+  if (query.pwd) {
+    const password = Array.isArray(query.pwd) ? query.pwd[0] : query.pwd;
+    const success = await performLogin(password);
+    if (success) {
+      router.replace({ path: '/home', query: { ...query, pwd: undefined } });
+    } else {
+      router.replace({ query: { ...query, pwd: undefined } });
+    }
+  } else if (query.login === 'admin') {
+    showAdminModal.value = true;
+    router.replace({ query: { ...query, login: undefined } });
+  }
+}, { immediate: true, deep: true });
 
 const isLocal = ref(window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
-const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'dg365ewal';
+const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'dslzkpvlm';
+
+// Pages that are part of the Hub (navbar is completely hidden on these)
+const hubPages = new Set(['/home', '/ledger', '/daybook', '/sample-room', '/stock-trend', '/pdf-gen', '/rate-chart', '/line-list', '/quotation', '/old-stock', '/analyzer']);
 
 // Hide mobile bottom bar inside Daybook & Ledger
 const hideMobileBottomBar = computed(() => {
@@ -94,27 +105,42 @@ const hideMobileBottomBar = computed(() => {
 });
 
 // UI State
-const showSidePanel = ref(false);
-const showCart = ref(false);
-const showAdminModal = ref(false);
 const activeScrollGroup = ref('');
-const companyName = ref('Shree Footwear');
+const companyName = ref('SF Srikakulam');
 
-// Load Config
+
+// Load Config with robust Offline Caching & Fallback
 const loadConfig = async () => {
     try {
         const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
-        const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${new Date().getTime()}`);
+        const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${Date.now()}`);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const conf = await response.json();
-        // Update store with loaded config
         appStore.$patch({ config: conf });
-        companyName.value = conf.companyName || 'Shree Footwear';
+        companyName.value = conf.companyName || 'SF Srikakulam';
+        try {
+            localStorage.setItem('sf_config_cache', JSON.stringify(conf));
+        } catch (e) {}
     } catch (err) {
-        toast.error("Failed to load app configuration");
+        // Offline Fallback 1: LocalStorage Cache
+        try {
+            const cached = localStorage.getItem('sf_config_cache');
+            if (cached) {
+                const conf = JSON.parse(cached);
+                appStore.$patch({ config: conf });
+                companyName.value = conf.companyName || 'SF Srikakulam';
+                return;
+            }
+        } catch (e) {}
+        
+        // Offline Fallback 2: Built-in default config
+        const fallbackConfig = { companyName: 'SF Srikakulam', theme: 'blue' };
+        appStore.$patch({ config: fallbackConfig });
+        companyName.value = fallbackConfig.companyName;
     }
 };
 
-const { checkAdminState, isAdmin, isSuperAdmin, login } = useAdmin();
+const { checkAdminState, isAdmin, isSuperAdmin, login: performLogin } = useAdmin();
 
 const { 
   loading: stockLoading, isRefreshing, error,
@@ -147,10 +173,20 @@ const toggleCart = () => {
     }
 };
 
-const handleAdminLogin = async (password) => {
+const handleAdminLogin = async (payload) => {
+  const pwd = typeof payload === 'object' ? payload.password : payload;
+  const redirectHome = typeof payload === 'object' ? payload.redirectHome : false;
+  
   showAdminModal.value = false;
-  if (!password) return;
-  await login(password);
+  if (!pwd) return;
+  
+  const result = await performLogin(pwd);
+
+  if (result && typeof result === 'object' && result.workzone) {
+    router.push(`/workzone/${result.workzone}`);
+  } else if (result && redirectHome) {
+    router.push('/home');
+  }
 };
 
 const handleSidebarClick = (group) => {
@@ -176,7 +212,7 @@ const handleCacheImages = async () => {
     
     const allProducts = stockData.value?.flatMap(group => group.products) || [];
     const productsWithImages = allProducts.filter(p => p.imageUrl);
-    const extraUrls = [];
+    const extraUrls = [ `${import.meta.env.BASE_URL}assets/logos/paragon-original-logo.png` ];
     
     if (groupedSidebar.value?.topBrands) {
         groupedSidebar.value.topBrands.forEach(item => {
@@ -197,11 +233,12 @@ const handleCacheImages = async () => {
       toast.update(toastId, { render: `Downloading assets ${current}/${total} (${percent}%)...`, type: 'info', isLoading: true, autoClose: false });
     });
     
+    toast.remove(toastId);
     if (result.success > 0) {
-      toast.update(toastId, { render: `✓ ${result.success} assets cached!`, type: 'success', isLoading: false, autoClose: 4000 });
+      toast.success(`✓ ${result.success} assets cached!`, { autoClose: 3500 });
     }
     if (result.failed > 0) {
-      toast.warning(`${result.failed} assets failed.`, { autoClose: 3000 });
+      toast.warning(`${result.failed} assets failed.`, { autoClose: 3500 });
     }
 };
 
@@ -213,7 +250,6 @@ onMounted(async () => {
   await loadStockData();
 
   await setupDailySyncNotification();
-  await performDeltaSync();
   
   if (Capacitor.isNativePlatform()) {
     try {
@@ -305,16 +341,22 @@ onMounted(async () => {
   border: none !important;
   margin-bottom: 8px !important;
   display: inline-flex !important;
-  animation: toast-spring-up 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards !important;
 }
 
-.Vue3Toastify__progress-bar,
-.Vue3Toastify__close-button {
+.Vue3Toastify__progress-bar {
   display: none !important;
 }
 
-@keyframes toast-spring-up {
-  0% { transform: translateY(100px) scale(0.85); opacity: 0; }
-  100% { transform: translateY(0) scale(1); opacity: 1; }
+.Vue3Toastify__close-button {
+  color: rgba(255, 255, 255, 0.7) !important;
+  opacity: 0.8 !important;
+  margin-left: 10px !important;
+  align-self: center !important;
+  cursor: pointer !important;
+}
+
+.Vue3Toastify__close-button:hover {
+  opacity: 1 !important;
+  color: #ffffff !important;
 }
 </style>

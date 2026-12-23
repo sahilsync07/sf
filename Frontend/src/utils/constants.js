@@ -52,13 +52,20 @@ export const BRAND_LISTS = {
         'KRishna Agency',
         'SHYAM',
         'AVTAR V V POLYMERS',
-        'ATHARV PLASTIC'
+        'ATHARV PLASTIC',
+        'SALASAR BALAJI',
+        'ARIHANT',
+        'ARHINAT',
+        'NAV DURGA RAIPUR',
+        'DELHI LOOSE MALL',
+        'Local Mall 05%'
     ],
     generalBoxPacking: [
         'ADDA',
         'ADDOXY',
         'AIRFAX',
-        'Hitway',
+        'HITWAY',
+        'ZYF TEX',
         'Paris',
         'TEUZ',
         'VAISHNO PLASTIC',
@@ -70,30 +77,54 @@ export const BRAND_LISTS = {
         'NEXGEN FOOTWEAR',
         'KOHINOOR',
         'UAM FOOTWEAR',
-        'BROCKKIE'
+        'BROCKKIE',
+        'VENUS',
+        'Mini F/w',
+        'SOLA',
+        'ORTHO',
+        'UXO',
+        'Brij Footwear',
+        'BRIZ FOOTWEAR',
+        'Durolite',
+        'AISON HAWAI@12%',
+        'ATHROX',
+        'HAMPER @5%',
+        'K-STAR@ 05%',
+        'PU MINI@12%',
+        'RESTO@5%',
+        'STYLE HAWAI@12%',
+        'SUNNY01 & TOSS @12%',
+        'VKG RIDE',
+        'Aaram @ 05%'
     ]
 };
+
+const baseUrl = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) ? import.meta.env.BASE_URL : '/';
 
 export const TOP_BRANDS_CONFIG = [
     {
         name: 'Cubix',
-        logo: 'https://res.cloudinary.com/dg365ewal/image/upload/v1749667073/cubixLogo_bwawj3.jpg',
+        logo: `${baseUrl}assets/logos/cubix-logo.png`,
     },
     {
         name: 'CUBIX 2',
-        logo: 'https://res.cloudinary.com/dg365ewal/image/upload/v1749667073/cubixLogo_bwawj3.jpg',
+        logo: `${baseUrl}assets/logos/cubix-logo.png`,
     },
     {
         name: 'Florex (Swastik)',
-        logo: 'https://res.cloudinary.com/dg365ewal/image/upload/v1749667072/florexLogo_sqgjln.png',
+        logo: `${baseUrl}assets/logos/florex-logo.png`,
     },
     {
         name: 'RELIANCE FOOTWEAR',
-        logo: 'https://res.cloudinary.com/dg365ewal/image/upload/v1749667072/relianceLogo_bvgwwz.png',
+        logo: `${baseUrl}assets/logos/reliance-logo.png`,
     },
     {
         name: 'Action',
-        logo: 'https://res.cloudinary.com/dg365ewal/image/upload/v1768150265/action-logo_dzd5mq.png',
+        logo: `${baseUrl}assets/logos/action-logo.png`,
+    },
+    {
+        name: 'AJANTA',
+        logo: `${baseUrl}assets/logos/ajanta-transparent-logo.png`,
     },
 ];
 
@@ -115,6 +146,7 @@ export const DEFAULT_MIN_DATE = new Date('2025-11-01');
 
 // New arrival threshold (1 month)
 export const NEW_ARRIVAL_MONTHS = 1;
+export const NEW_ARRIVAL_DAYS_THRESHOLD = 30;
 
 // Artificial delay for visual loading state during filtering (reduced from 1500 to 50 for speed)
 export const FILTER_DELAY_MS = 50;

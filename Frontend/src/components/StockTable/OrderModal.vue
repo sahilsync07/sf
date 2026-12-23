@@ -25,7 +25,7 @@
                     :value="customerPhone"
                     @input="$emit('update:customerPhone', $event.target.value)"
                     type="tel" 
-                    placeholder="e.g. 9348343310"
+                    placeholder="e.g. 9876543210"
                     class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none transition-all font-medium text-slate-800 placeholder:text-slate-400"
                   >
                </div>

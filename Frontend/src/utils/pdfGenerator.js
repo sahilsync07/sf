@@ -1,35 +1,5 @@
-import { formatProductName, normalizeId } from "./formatters";
+import { formatProductName, normalizeId, getCleanProductName } from "./formatters";
 import { extractColor } from "./colors";
-
-/**
- * Clean product name by removing colors and sizes for the table
- */
-const getCleanProductName = (name) => {
-    if (!name) return '';
-    let clean = name;
-
-    // Remove Colors
-    const colorData = extractColor(name);
-    if (colorData && colorData.originalTokens) {
-        colorData.originalTokens.forEach(token => {
-            const regex = new RegExp(`\\b${token}\\b`, 'gi');
-            clean = clean.replace(regex, '');
-        });
-    }
-
-    // Remove Price pattern
-    clean = clean.replace(/((?:RS|MRP|@))[\.\s]*(\d+(\.\d+)?)/gi, '');
-    // Remove Size pattern
-    clean = clean.replace(/(?:^|[\s\(])(\d{1,2})\s*[xX*]\s*(\d{1,2})(?:[\s\)]|$)/g, ' ');
-
-    clean = clean.replace(/\(\s*\)/g, '');
-    clean = clean.replace(/[\/\-]+\s*$/g, '')
-        .replace(/^\s*[\/\-]+/g, '')
-        .replace(/\s*[\/\-]+\s*/g, ' ');
-
-    const cleanedString = clean.replace(/\s+/g, ' ').trim();
-    return formatProductName(cleanedString);
-};
 
 const getProductSize = (name) => {
     if (!name) return '-';
@@ -60,11 +30,13 @@ export const generateOrderPDF = async (cart, customerDetails) => {
         // Company Name
         doc.setFont("helvetica", "bold");
         doc.setFontSize(22);
+        doc.setTextColor(0, 0, 0); // Pure Black
         doc.text("SHREE FOOTWEAR", pageWidth / 2, 20, { align: "center" });
 
         // Subtitle
         doc.setFontSize(10);
         doc.setFont("helvetica", "normal");
+        doc.setTextColor(80); // Dark Gray
         doc.text("SF SRIKAKULAM • ANDHRA PRADESH", pageWidth / 2, 27, { align: "center" });
 
         // Purchase Order Badge (Outlined, not filled)
@@ -122,15 +94,21 @@ export const generateOrderPDF = async (cart, customerDetails) => {
 
 
         // --- 3. TABLE (Compact & Minimalist) ---
+        const hasComments = cart.some(i => (i.comment && i.comment.trim()) || (i.sizeRequirement && i.sizeRequirement.trim()));
+
         // Explicit alignment for headers
         const tableColumn = [
             { content: "#", styles: { halign: 'center' } },
             { content: "ARTICLE", styles: { halign: 'left' } },
             { content: "SIZE", styles: { halign: 'center' } },
-            { content: "COLOR", styles: { halign: 'left' } }, // Color body is default left
+            { content: "COLOR", styles: { halign: 'left' } },
             { content: "QTY", styles: { halign: 'center' } },
             { content: "STOCK", styles: { halign: 'center' } }
         ];
+
+        if (hasComments) {
+            tableColumn.push({ content: "REQUIREMENT / NOTE", styles: { halign: 'left' } });
+        }
 
         const tableRows = [];
 
@@ -144,6 +122,8 @@ export const generateOrderPDF = async (cart, customerDetails) => {
             const qtyLabel = item.quantity === 1 ? 'Set' : 'Sets';
             const stockLabel = stockQty === 1 ? 'Pair' : 'Pairs';
 
+            const commentText = (item.comment || item.sizeRequirement || '').trim();
+
             const rowData = [
                 index + 1,
                 cleanName,
@@ -152,8 +132,30 @@ export const generateOrderPDF = async (cart, customerDetails) => {
                 `${item.quantity} ${qtyLabel}`,
                 `${stockQty} ${stockLabel}`
             ];
+
+            if (hasComments) {
+                rowData.push(commentText || '-');
+            }
+
             tableRows.push(rowData);
         });
+
+        const columnStyles = hasComments ? {
+            0: { cellWidth: 8, halign: 'center', fontStyle: "bold", textColor: [100] },
+            1: { cellWidth: 'auto', fontStyle: "bold" },
+            2: { cellWidth: 18, halign: 'center' },
+            3: { cellWidth: 24, halign: 'left' },
+            4: { cellWidth: 22, halign: 'center', fontStyle: 'bold' },
+            5: { cellWidth: 22, halign: 'center', textColor: [120] },
+            6: { cellWidth: 45, halign: 'left', fontStyle: 'italic', textColor: [80] }
+        } : {
+            0: { cellWidth: 10, halign: 'center', fontStyle: "bold", textColor: [100] },
+            1: { cellWidth: 'auto', fontStyle: "bold" },
+            2: { cellWidth: 24, halign: 'center' },
+            3: { cellWidth: 30, halign: 'left' },
+            4: { cellWidth: 28, halign: 'center', fontStyle: 'bold' },
+            5: { cellWidth: 28, halign: 'center', textColor: [120] }
+        };
 
         autoTable(doc, {
             head: [tableColumn],
@@ -161,7 +163,7 @@ export const generateOrderPDF = async (cart, customerDetails) => {
             startY: startY + 20,
             theme: 'plain',
             styles: {
-                fontSize: 9,
+                fontSize: 8.5,
                 cellPadding: 3,
                 valign: 'middle',
                 font: 'helvetica',
@@ -173,7 +175,7 @@ export const generateOrderPDF = async (cart, customerDetails) => {
                 fillColor: false,
                 textColor: [0, 0, 0],
                 fontStyle: 'bold',
-                fontSize: 9,
+                fontSize: 8.5,
                 lineWidth: { bottom: 1.5 },
                 lineColor: [0, 0, 0]
             },
@@ -181,15 +183,7 @@ export const generateOrderPDF = async (cart, customerDetails) => {
                 lineColor: [200, 200, 200],
                 lineWidth: { bottom: 0.1 },
             },
-            // Column Specifics (Increased widths for side columns to reduce Article width)
-            columnStyles: {
-                0: { cellWidth: 10, halign: 'center', fontStyle: "bold", textColor: [100] },
-                1: { cellWidth: 'auto', fontStyle: "bold" },
-                2: { cellWidth: 24, halign: 'center' }, // Increased from 22
-                3: { cellWidth: 30, halign: 'left' },   // Increased from 28
-                4: { cellWidth: 28, halign: 'center', fontStyle: 'bold' }, // Increased from 25
-                5: { cellWidth: 28, halign: 'center', textColor: [120] }   // Increased from 25
-            }
+            columnStyles: columnStyles
         });
 
         // --- 4. FOOTER ---

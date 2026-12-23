@@ -174,7 +174,7 @@ export function useImageCache() {
             }
 
             lastCacheTime.value = new Date().toISOString();
-            localStorage.setItem('sf_last_cache_time', lastCacheTime.value);
+            localStorage.setItem('sbe_last_cache_time', lastCacheTime.value);
 
         } catch (error) {
             console.error('Cache operation failed:', error);
@@ -224,7 +224,7 @@ export function useImageCache() {
             await caches.delete(CACHE_NAME);
             cachedCount.value = 0;
             lastCacheTime.value = null;
-            localStorage.removeItem('sf_last_cache_time');
+            localStorage.removeItem('sbe_last_cache_time');
             return true;
         } catch (error) {
             console.error('Failed to clear cache:', error);
@@ -268,7 +268,7 @@ export function useImageCache() {
     };
 
     // Load last cache time from storage
-    const storedCacheTime = localStorage.getItem('sf_last_cache_time');
+    const storedCacheTime = localStorage.getItem('sbe_last_cache_time');
     if (storedCacheTime) {
         lastCacheTime.value = storedCacheTime;
     }

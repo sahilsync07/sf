@@ -1,9 +1,17 @@
+import { fileURLToPath, URL } from 'node:url';
 import { defineConfig } from "vite";
 import vue from "@vitejs/plugin-vue";
 import { VitePWA } from 'vite-plugin-pwa';
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+      'vue3-toastify/dist/index.css': fileURLToPath(new URL('./src/composables/empty.css', import.meta.url)),
+      'vue3-toastify': fileURLToPath(new URL('./src/composables/useToast.js', import.meta.url))
+    }
+  },
   plugins: [
     vue(),
     VitePWA({
@@ -11,7 +19,23 @@ export default defineConfig(({ mode }) => ({
       injectRegister: 'auto',
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json,vue,txt,woff2}'],
-        maximumFileSizeToCacheInBytes: 15 * 1024 * 1024
+        maximumFileSizeToCacheInBytes: 15 * 1024 * 1024,
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/res\.cloudinary\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'cloudinary-image-cache',
+              expiration: {
+                maxEntries: 3000,
+                maxAgeSeconds: 60 * 60 * 24 * 30 // 30 Days local disk cache
+              },
+              cacheableResponse: {
+                statuses: [0, 200]
+              }
+            }
+          }
+        ]
       },
       manifest: {
         name: 'SF Srikakulam',
@@ -33,5 +57,5 @@ export default defineConfig(({ mode }) => ({
       }
     })
   ],
-  base: mode === 'android' ? "./" : "/sf/", // '/sf/' for GH Pages
+  base: mode === 'android' ? "./" : "/sf/", // '/sf/' for GH Pages, './' for Android
 }));
