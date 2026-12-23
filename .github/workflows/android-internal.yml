@@ -59,6 +59,13 @@ jobs:
         working-directory: Frontend/android
         run: chmod +x ./gradlew && ./gradlew bundleRelease
 
+      - name: Upload signed AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: e-sf-release-aab
+          path: Frontend/android/app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+
       - name: Upload to Play Store
         id: upload_internal
         continue-on-error: true

@@ -98,6 +98,13 @@ jobs:
           chmod +x ./gradlew
           ./gradlew bundleRelease
 
+      - name: Upload signed AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sf-hub-release-aab
+          path: sf-hub/android/app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+
       # ─── 1. UPLOAD TO INTERNAL TESTING ───
       - name: Upload to Google Play (Internal Testing)
         id: upload_internal
