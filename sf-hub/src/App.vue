@@ -1,11 +1,11 @@
 <template>
   <div class="min-h-screen relative" style="background-color: #f8f6f1; background-image: radial-gradient(circle at 85% 15%, rgba(253, 230, 138, 0.4) 0%, rgba(251, 191, 36, 0.12) 35%, transparent 70%), radial-gradient(circle at 15% 85%, rgba(196, 181, 253, 0.3) 0%, rgba(139, 92, 246, 0.1) 35%, transparent 65%); background-repeat: no-repeat; background-attachment: fixed; background-size: cover;">
     <router-view></router-view>
-
-    <AdminLoginModal
-      :show="showAdminModal"
-      @close="showAdminModal = false"
-      @login="handleAdminLogin"
+    
+    <AdminLoginModal 
+       :show="showAdminModal"
+       @close="showAdminModal = false"
+       @login="handleAdminLogin"
     />
   </div>
 </template>
@@ -16,6 +16,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import { AppUpdate } from '@capawesome/capacitor-app-update';
+import { toast } from 'vue3-toastify';
 
 import AdminLoginModal from '@/components/StockTable/AdminLoginModal.vue';
 
@@ -27,6 +28,7 @@ const route = useRoute();
 const router = useRouter();
 const appStore = useAppStore();
 
+// Extract metadata instantly on cache load
 watch(() => appStore.stockData, (newData) => {
   if (newData && newData.length > 0) {
     const meta = newData.find(g => g.groupName === '_META_DATA_' || g.group === '_META_DATA_');
@@ -36,6 +38,7 @@ watch(() => appStore.stockData, (newData) => {
   }
 }, { deep: true, immediate: true });
 
+// Watch for login query param
 watch(() => route.query, async (query) => {
   if (query.pwd) {
     const password = Array.isArray(query.pwd) ? query.pwd[0] : query.pwd;
@@ -53,42 +56,43 @@ watch(() => route.query, async (query) => {
 
 const showAdminModal = ref(false);
 
+// Load Config (Offline-First)
 const loadConfig = async () => {
-  const CACHE_KEY = 'sf-config-cache';
-  try {
-    const cached = localStorage.getItem(CACHE_KEY);
-    if (cached) {
-      appStore.$patch({ config: JSON.parse(cached) });
-    }
-  } catch (e) {}
+    const CACHE_KEY = 'sf-config-cache';
+    try {
+        const cached = localStorage.getItem(CACHE_KEY);
+        if (cached) {
+            appStore.$patch({ config: JSON.parse(cached) });
+        }
+    } catch (e) {}
 
-  try {
-    const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
-    const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${new Date().getTime()}`);
-    if (response.ok) {
-      const conf = await response.json();
-      appStore.$patch({ config: conf });
-      try {
-        localStorage.setItem(CACHE_KEY, JSON.stringify(conf));
-      } catch (e) {}
+    try {
+        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
+        const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${new Date().getTime()}`);
+        if (response.ok) {
+            const conf = await response.json();
+            appStore.$patch({ config: conf });
+            try {
+                localStorage.setItem(CACHE_KEY, JSON.stringify(conf));
+            } catch (e) {}
+        }
+    } catch (err) {
+        console.log('[SF Hub] Using cached configuration (offline mode).');
     }
-  } catch (err) {
-    console.log('[SF Hub] Using cached configuration (offline mode).');
-  }
 };
 
-const { checkAdminState, login: performLogin } = useAdmin();
+const { checkAdminState, isAdmin, isSuperAdmin, login: performLogin } = useAdmin();
 
 const isLocal = ref(window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
-const { loadStockData } = useStockData(isLocal);
+const { loadStockData, updateStockData } = useStockData(isLocal);
 
 const handleAdminLogin = async (payload) => {
   const pwd = typeof payload === 'object' ? payload.password : payload;
   const redirectHome = typeof payload === 'object' ? payload.redirectHome : false;
-
+  
   showAdminModal.value = false;
   if (!pwd) return;
-
+  
   const success = await performLogin(pwd);
 
   if (success && redirectHome) {
@@ -103,7 +107,8 @@ onMounted(async () => {
   await checkAdminState();
   await fetchStockMetadataLastSync();
   await loadStockData();
-
+  
+  // Android App Update Check
   if (Capacitor.isNativePlatform()) {
     try {
       const info = await AppUpdate.getAppUpdateInfo();
@@ -119,14 +124,15 @@ onMounted(async () => {
     }
   }
 
+  // Hardware Back Button Handling
   if (Capacitor.getPlatform() === 'android') {
-    backListener = await CapacitorApp.addListener('backButton', ({ canGoBack }) => {
-      if (canGoBack) {
-        router.back();
-      } else {
-        CapacitorApp.exitApp();
-      }
-    });
+      backListener = await CapacitorApp.addListener('backButton', ({ canGoBack }) => {
+          if (canGoBack) {
+              router.back();
+          } else {
+              CapacitorApp.exitApp();
+          }
+      });
   }
 });
 
@@ -138,11 +144,14 @@ onUnmounted(() => {
 </script>
 
 <style>
+/* ==========================================================
+   MODERN TOAST OVERRIDES (CSS Variables Strategy)
+   ========================================================== */
 :root {
   --toastify-toast-width: auto !important;
   --toastify-toast-min-height: 48px !important;
   --toastify-toast-max-height: 800px !important;
-  --toastify-toast-bd-radius: 99px !important;
+  --toastify-toast-bd-radius: 99px !important; 
   --toastify-font-family: inherit !important;
   --toastify-z-index: 999999 !important;
   --toastify-text-color-light: #f8fafc !important;
@@ -153,7 +162,7 @@ onUnmounted(() => {
   --toastify-color-success: rgba(15, 23, 42, 0.95) !important;
   --toastify-color-warning: rgba(15, 23, 42, 0.95) !important;
   --toastify-color-error: rgba(15, 23, 42, 0.95) !important;
-  --toastify-icon-color-success: #22c55e !important;
+  --toastify-icon-color-success: #22c55e !important; 
 }
 
 .Toastify__toast-container {
@@ -173,10 +182,10 @@ onUnmounted(() => {
 
 .Toastify__toast {
   margin: 0 auto !important;
-  border-radius: 99px !important;
+  border-radius: 99px !important; 
   pointer-events: auto !important;
   padding: 10px 24px !important;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 
               0 0 0 1px rgba(255, 255, 255, 0.1) inset !important;
   backdrop-filter: blur(24px) saturate(200%) !important;
   -webkit-backdrop-filter: blur(24px) saturate(200%) !important;

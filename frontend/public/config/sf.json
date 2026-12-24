@@ -1,0 +1,202 @@
+{
+    "companyName": "SF Srikakulam",
+    "theme": "blue",
+    "tallyGroups": [
+        "4WAY SPORT",
+        "A G ENTERPRISES",
+        "AAGAM POLYMER",
+        "Aaram @ 05%",
+        "ACTION@5%",
+        "ADDA",
+        "ADDOXY",
+        "AGRA",
+        "AIRFAX",
+        "AIRSON",
+        "AIRSUN",
+        "AISON HAWAI@12%",
+        "AJANTA SHOES @ 5%",
+        "AMBIKA FOOTWEAR",
+        "ARITCLE WRONGLY ENTERED",
+        "ASHU",
+        "ATHROX",
+        "Avon International (WOODS)",
+        "Balaji",
+        "Barun",
+        "BROCKKIE HAWAI@5%",
+        "CUBIX",
+        "CUBIX@12%",
+        "DELHI LOOSE MALL",
+        "DUROLITE SCHOOL SHOES",
+        "Eeeken @ 05%",
+        "Eeken",
+        "Electrical & Electronic",
+        "Escoute",
+        "Fencer",
+        "FENCER@12%",
+        "Fender",
+        "Florex (Swastik)",
+        "GLAMIUM",
+        "GOKUL FOOTWEAR",
+        "HAMPER @5%",
+        "Hawai @ 05%",
+        "Hawai Chappal",
+        "HITWAY",
+        "J.K Plastic",
+        "J.K.Plastic",
+        "K-STAR@ 05%",
+        "KHADIM",
+        "Kohinoor",
+        "LEO",
+        "Local Mall 05%",
+        "Magnet",
+        "MARUTI PLASTICS",
+        "Max",
+        "Mini F/w",
+        "NAV DURGA ENTERPRISES",
+        "NEXGEN FOOTWEAR",
+        "NEXUS",
+        "NON BRAND",
+        "NX KIDS SANDEL",
+        "Old No Stock",
+        "OTHERS",
+        "P-TOES",
+        "P-Toes @ 05%",
+        "PANKAJ PLASTIC",
+        "PARAGON",
+        "Paragon @ 05%",
+        "Paragon Blot",
+        "PARAGON COMFY",
+        "PARAGON GENTS",
+        "PARAGON LADIES",
+        "PARAGON MAX @ 05%",
+        "Paralite",
+        "Paralite @ 05%",
+        "Pareek Soucks",
+        "PARIS",
+        "Polish Liquid @18%",
+        "Polissh & Brush @ 18 %",
+        "PU MINI@12%",
+        "PU-LION",
+        "R K TRADERS",
+        "R R POLYPLAST",
+        "RELIANCE FOOTWEAR",
+        "RESTO@5%",
+        "Ruban F/w",
+        "S S BANSAL",
+        "Safety",
+        "SCHEME",
+        "School",
+        "SCHOOL SHOE DUROLITE",
+        "School Shoes @ 05%",
+        "Shree Shyam Ind",
+        "SHYAM",
+        "Solea @ 05%",
+        "Solea & Meriva , Mascara",
+        "SRG ENTERPRISES",
+        "Stimulus",
+        "Stimulus @ 12%",
+        "STYLE HAWAI@5%",
+        "SUNNY01 & TOSS @12%",
+        "TEUZ",
+        "UAM FOOTWEAR",
+        "VAISHNO PLASTIC",
+        "VARDHMAN PLASTICS",
+        "Vertex & Slickers @ 05%",
+        "VERTEX, SLICKERS & FENDER",
+        "VKG RIDE",
+        "Walkahoic@ 05%",
+        "Walkaholic",
+        "Xpania",
+        "YASH FOOTWEAR",
+        "ZYF TEX"
+    ],
+    "brands": [
+        {
+            "name": "Vertex & Slickers",
+            "logo": "/sf/assets/logos/vertex-logo.png"
+        },
+        {
+            "name": "Paralite",
+            "logo": "/sf/assets/logos/paralite-logo.png"
+        },
+        {
+            "name": "Solea",
+            "logo": "/sf/assets/logos/solea-logo.png"
+        },
+        {
+            "name": "Ajanta",
+            "logo": "/sf/assets/logos/ajanta-transparent-logo.png"
+        },
+        {
+            "name": "Stimulus",
+            "logo": "/sf/assets/logos/stimulus-logo.png"
+        },
+        {
+            "name": "P-Toes",
+            "logo": "/sf/assets/logos/ptoes-pill-logo.png"
+        },
+        {
+            "name": "Brockkie",
+            "logo": "/sf/assets/logos/brockkie-logo.png"
+        },
+        {
+            "name": "Walkaholic",
+            "logo": "/sf/assets/logos/walkaholic-logo.png"
+        },
+        {
+            "name": "Eeken",
+            "logo": "/sf/assets/logos/eeken-logo.png"
+        },
+        {
+            "name": "Paragon",
+            "logo": "/sf/assets/logos/paragon-transparent-logo.png"
+        },
+        {
+            "name": "Action",
+            "logo": "/sf/assets/logos/action-pill-logo.png"
+        }
+    ],
+    "brandGroups": {
+        "Paragon": [
+            "Walkaholic",
+            "VERTEX, SLICKERS & FENDER",
+            "Stimulus",
+            "Solea & Meriva , Mascara",
+            "P-TOES",
+            "P-TOES PARALITE",
+            "Paralite",
+            "PARAGON COMFY",
+            "Paragon Blot",
+            "PARAGON",
+            "Max",
+            "Hawai Chappal"
+        ]
+    },
+    "customFilters": {
+        "Kids": [
+            "kid",
+            "toes",
+            "boy",
+            "girl"
+        ],
+        "Shoe": [
+            "shoe"
+        ]
+    },
+    "toolbarFilters": [
+        {
+            "id": "All",
+            "label": "All Items"
+        },
+        {
+            "id": "Brands",
+            "type": "dynamic",
+            "label": "Brands"
+        }
+    ],
+    "sortPriority": [
+        "cubix",
+        "florex",
+        "walkaholic"
+    ]
+}

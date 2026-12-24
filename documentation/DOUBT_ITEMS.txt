@@ -1,0 +1,494 @@
+SHREE FOOTWEAR - UNMATCHED / DOUBTFUL STOCK PHOTOS LOG
+Generated: 2026-12-24T15:20:15.443Z
+Total scanned: 725
+Auto-uploaded (confirmed): 100 photos (116 products)
+Approved & uploaded (Group A+B): 23 photos
+Unmatched / unlabeled / not in stock-data.json: 476
+
+=== ALTERNATE COLOR / DUPLICATE PHOTOS NOT OVERWRITTEN ===
+IMG-20260825-WA0102.jpg  | AT 379 MRP 229 (ambiguous: OLV vs GREY)
+IMG-20261212-WA0308.jpg  | SOLEA 7138 MAROON (same SKU as uploaded 7138 BLUE)
+IMG-20261213-WA0094.jpg  | 6195 TAN (same SKU as uploaded 6195 BLUE)
+IMG-20261213-WA0096.jpg  | Vertex 650001 GS BROWN (same SKU as uploaded 650001 BLACK)
+IMG-20261031-WA0455.jpg  | Duplicate of MODEL 8415 Brown
+IMG-20260825-WA0125.jpg  | Duplicate of AJ CUSHION 024
+IMG-20260920-WA0011.jpg  | Duplicate of AJ CUSHION 024
+IMG-20260924-WA0044.jpg  | Duplicate of AJ CUSHION 024
+
+=== UNMATCHED / NO-TEXT / NOT IN CURRENT TALLY STOCK ===
+IMG-20260608-WA0098.jpg | reason=no_text
+IMG-20260613-WA0209.jpg | reason=unmatched | ocr=Rraqoq SOLEA YEARS 4 QING MODEL NO. PU700006LS Soft Insole BOTTLE-GREEN SIZE: 04/09 MRP : 
+IMG-20260613-WA0302.jpg | reason=no_text
+IMG-20260613-WA0319.jpg | reason=unmatched | ocr=puFLOREX Article ALISKA-I SIZE : 11X13,1X3 Pink Wine follow us on /
+IMG-20260613-WA0321.jpg | reason=unmatched | ocr=Article PANDA SIZE : 5X10 follow us on : puFLOREX WALK IN FOR BETTER quality FLORE Navy 29
+IMG-20260613-WA0322.jpg | reason=unmatched | ocr=ART : OMEGA SIZE : follow us on : Color : Orange o@ooo puFLOREX Color : Blue Color : Green
+IMG-20260613-WA0323.jpg | reason=unmatched | ocr=puFLOREX puFLø2EX PANTHER SIZE : 8X10, IX3, 4X5 Green follow us on / Yellow 19/38
+IMG-20260613-WA0324.jpg | reason=unmatched | ocr=( PUJJ ) MOJ
+IMG-20260613-WA0325.jpg | reason=unmatched | ocr=puFLOREX FIFA SIZE : 8X10, 11X13, IX3, 4X5 Black follow us on / Blue 23/38
+IMG-20260613-WA0326.jpg | reason=unmatched | ocr=WILD-I SIZE : NEWArrivaI Yellow Orange
+IMG-20260613-WA0331.jpg | reason=unmatched | ocr=RUH1-16 Size : 4x7,5x8 Copper FOLLOW uS ON 00000 ORESTO Wine Peacock
+IMG-20260613-WA0338.jpg | reason=unmatched | ocr=PACIFIC SIZE: ax Yellow follow us on Q puFLOREX Green FLORE Red 4/41
+IMG-20260613-WA0339.jpg | reason=unmatched | ocr=puFLOREX CRAZY follow us on Green VLOREX Orange 11/41
+IMG-20260613-WA0340.jpg | reason=unmatched | ocr=Article TONNY SIZE : follow us on puFLOREX WALK IN FOR BETTER quality Orange Yellow
+IMG-20260613-WA0341.jpg | reason=unmatched | ocr=puFLOREX ART : NIKE-3 SIZE : 5X10 Color : Aqua Color : Green Color : Red •o@ooo follow us 
+IMG-20260613-WA0342.jpg | reason=unmatched | ocr=puFLOREX Fashion that Follows you. Art. VIPER Size 8X5
+IMG-20260613-WA0351.jpg | reason=no_text
+IMG-20260701-WA0110.jpg | reason=unmatched | ocr=aragoq Monsoon Scheme for Retailers* SCHEME AREA ANDHRA PRADESH SCHEME PERIOD OlthJulyto 1
+IMG-20260723-WA0417.jpg | reason=unmatched | ocr=SYÜERGY TRACK NAVY SIZE MRP Q49/- DISCOUNT
+IMG-20260723-WA0418.jpg | reason=unmatched | ocr=• • • •SYäERGY TRACK BLACK SIZE 7xlO MRP 049/- DISCOUNT LIGHTWEIGHT COMFORT t tt BREATHABL
+IMG-20260723-WA0421.jpg | reason=unmatched | ocr=actifffJri MEGREZ COMFORT REDEFINED COLOUR WHITE SIZE LIGHT WEIGHT COMFORT FIT DURABLE & S
+IMG-20260723-WA0423.jpg | reason=unmatched | ocr=äif/Jå CORE COMFORT. STYLE. CORE. WHITE ARTICLE CORE SIZE COLOUR WHITE LIGHTWEIGHT COMFORT
+IMG-20260723-WA0424.jpg | reason=unmatched | ocr=MEGREZ COMFORT REDEFINED COLOUR LIGHT GREY SIZE LIGHT WEIGHT COMFORT FIT DURABLE & STRONG 
+IMG-20260723-WA0861.jpg | reason=unmatched | ocr=size 05*09 Rate 45 /-
+IMG-20260723-WA0864.jpg | reason=unmatched | ocr=jugqtu!lf
+IMG-20260728-WA0180.jpg | reason=unmatched | ocr=ART - HONDA SIZE -
+IMG-20260728-WA0183.jpg | reason=unmatched | ocr=ART- HONDA SIZE -
+IMG-20260728-WA0184.jpg | reason=unmatched | ocr=ART - HONDA SIZE -
+IMG-20260731-WA0048.jpg | reason=unmatched | ocr=ART NO. AT-395/41 SIZE - 6 x 10 m.R.p-<359.oo/- YEARS OF LEGACY IN CRAFTSMANSHIP SHOES I S
+IMG-20260815-WA0032.jpg | reason=unmatched | ocr=AUGUST Happy Independence Day RAM RAM Jl orning (Happy Satårday 7/8S
+IMG-20260821-WA0063.jpg | reason=unmatched | ocr=Model No. 2140 OLIVE GREEN Size: 06/10 MRP•. Q99.oo sole: EVA Packing: 24
+IMG-20260824-WA0034.jpg | reason=no_text
+IMG-20260824-WA0039.jpg | reason=unmatched | ocr=ART NO PUG-BSII-I YEARS SHOES I Since 1956 SOFT CUSHION m.R.P SIZE 6 x 10 279.00/- 0 0 6 V
+IMG-20260824-WA0040.jpg | reason=unmatched | ocr=FLAUNT YOUR STEPS INTRODUCING SIZE: 2 X 5 C0/0h$ WIDE STRAP FOR BETTER COMFORT 8 GRIP. BET
+IMG-20260824-WA0961.jpg | reason=unmatched | ocr=GET SUMMER READY IN STYLE! TOTO SOFT - 43 SIZE X 1 MRP.?.121.OO Ajanta S H Since 1956 EW A
+IMG-20260824-WA0962.jpg | reason=unmatched | ocr=OG osoé .90
+IMG-20260824-WA0963.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 LIGHT WEIGHT ANTI SLIP SOLE EXTRA COMFORT CEL - 111 SIZE M.R.P.e
+IMG-20260824-WA0964.jpg | reason=unmatched | ocr=Like You Mean It ... CHERRY LIGHT SKID LIGHTWEIGHT FLEXIBLE FIRST DRYING SUPER COMFORTABLE
+IMG-20260824-WA0967.jpg | reason=unmatched | ocr=oe\N ART NO PUG-BS11-a YEARS SHOES I Since 1956 SOFT CUSHION SIZE 6 x 10 279.00/- 00 6 VWU
+IMG-20260824-WA0969.jpg | reason=unmatched | ocr=eso ART NO. PUG-BSOB/Q SOFT' O f in YEARS SHOES I Since 1956 SIZE 31?.00)
+IMG-20260824-WA0970.jpg | reason=unmatched | ocr=All-Day Comfort ENHANCED DURABILITY & ABRASION RESISTANT LOOK PLUS - 08 SIZE : 6 x 10 M.R.
+IMG-20260824-WA0971.jpg | reason=unmatched | ocr=YEARS OF LEGACY IN CRAFTSMANSHIP PIO SHOES I Since 1956 ART NO. PUG-BSD-I f Ajanta SIZE s 
+IMG-20260824-WA0972.jpg | reason=unmatched | ocr=YEARS OF LEGACY IN CRAFTSMANSHIP SHOES I Since 1956 Ajanta SIZE SOFT I—pADDlNG m.R.p ART N
+IMG-20260824-WA0977.jpg | reason=unmatched | ocr=Ajanta SHOESI Since 1956 CEG 1001 cetac/e Size: 6x10 MRP: 135/- Color: Black
+IMG-20260825-WA0099.jpg | reason=unmatched | ocr=oqjæ2t4% CEG-46 ZEP Size: 02*05 MRP•. 131 /- *vo/ön COLOR RED
+IMG-20260825-WA0103.jpg | reason=unmatched | ocr=AT 358/73 Size: 06*10 — MRP: 397/-
+IMG-20260825-WA0115.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 ECO-20 LIGHT SOFT WEIGHT CUSHION Size. • 06*10 FLEXIBLE SOLE MRP
+IMG-20260825-WA0117.jpg | reason=unmatched | ocr=oqjækte SHOFT -01 / Size: 05*08 MRP•. 165/-
+IMG-20260825-WA0118.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 PUB451/9 Size: 08*10 & 11*13 & 01*04 MRP: 279/- & 299/- & 319/- 
+IMG-20260825-WA0120.jpg | reason=unmatched | ocr=oqanta SHOES I Since 1956 MEDIFIT Size: 06*10 O MRP: 188/- Color: BRN
+IMG-20260825-WA0121.jpg | reason=unmatched | ocr=Ajanta SHOESI Since 1956 NAN0-08 —fibxoO Size: 09*01 O MRP.• 129 /- Color: DP.BLU
+IMG-20260825-WA0122.jpg | reason=unmatched | ocr=jet Ajanta SHOES I Since 1956 E.P.G 07 Size: 6x9 MRP: 139 /- O LIGHT WEIGHT O DURABLE & FL
+IMG-20260825-WA0123.jpg | reason=unmatched | ocr=4966 c ot.A€oqfi 06*10 gwe•.
+IMG-20260825-WA0124.jpg | reason=unmatched | ocr=Ajanta SHOESI Since 1956 ENERGY PLUS MASSAGE FOOTBED DURABLE LIGHT & FLEXIBLE WEIGHT 06*10
+IMG-20260825-WA0126.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 FiRE OT LIGHT WEIGHT O DURABLE COMFORT & FLEXIBLE FIT • 06*10 Si
+IMG-20260825-WA0127.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 LOOK-08 O LIGHT WEIGHT O/ O DURABLE & FLEXIBLE O ANTI-SKID SOLE 
+IMG-20260825-WA0128.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 TOTO SOFT MUSIC qeggn Size: 09*01 MRP: 137/- Color: GREEN
+IMG-20260830-WA0133.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660033G IS 6721 TYPE II CM/L:6300102684 ( Soft Insole BROWN SIZE MRP SOL
+IMG-20260830-WA0134.jpg | reason=unmatched | ocr=r tex PUXP660033G IS 6721 TYPE II CM/L:6300102684 ( Soft Insole BLACK SIZE MRP SOLE : 06/1
+IMG-20260830-WA0135.jpg | reason=unmatched | ocr=( Soft Insole TAN SIZE MRP SOLE • 06/10 : 039.00 PACKING : 24 PAIRS Rraqoli r tex PUXP6600
+IMG-20260830-WA0136.jpg | reason=unmatched | ocr=( Soft Insole BROWN SIZE MRP SOLE • 06/10 : 039.00 PACKING : 24 PAIRS Rraqoli r tex PUXP66
+IMG-20260830-WA0137.jpg | reason=unmatched | ocr=( Soft Insole BLACK SIZE MRP SOLE • 06/10 : 039.00 PACKING : 24 PAIRS Rraqoli r tex PUXP66
+IMG-20260830-WA0138.jpg | reason=unmatched | ocr=Rraqoli SOI-EA MODEL NO. PU700076L ( Soft Insole ROSE GOLD SIZE: 04/09 IS : 6721 TYPE II M
+IMG-20260830-WA0143.jpg | reason=unmatched | ocr=Rraqo:i ertex 6743 BROWN Q60.oo SOLE : PU I PACKING : 24 PAIRS
+IMG-20260830-WA0145.jpg | reason=no_text
+IMG-20260904-WA0061.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG 37 Ajanta LIGHTWEIGHT COMFORT Ajanta ttt SOFT & FLEXIBLE DESI
+IMG-20260914-WA0012.jpg | reason=unmatched | ocr=Rraqoq@ Happ% May Lord Ganesha remove all obstacles from your life and fill it with happin
+IMG-20260918-WA0052.jpg | reason=unmatched | ocr=A EVERY DAY BRIGHTER Ajanta SHOES I Since 1956 CG 37 Size: MRP: 019/- LIGHTWEIGHT COMFORT 
+IMG-20260918-WA0053.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 QUALITY STEPS BRIGHTER DAYS COMFORT STYLE FOR EVERYDAY CG37 LIGH
+IMG-20260918-WA0055.jpg | reason=unmatched | ocr=oqanta SHOES I Since 1956 COMFORT BETTER TOMORROW CG37 MRP:æ Janta EVERYDAY WEAR 3, Size: 
+IMG-20260918-WA0057.jpg | reason=unmatched | ocr=TRUSTED COMFORT BRIGHTER TOMORROW EVERYDAY STYLE ALWAYS WITH YOU CG 40 Size: 6x10 MRP: 019
+IMG-20260918-WA0058.jpg | reason=unmatched | ocr=LIGHT STEPS BRIGHTER DAYS LIGHTWEIGHT COMFORT SUPERIOR GRIP SINCE 1956 DURABLE QUALITY COM
+IMG-20260920-WA0010.jpg | reason=unmatched | ocr=orning oo
+IMG-20260922-WA0062.jpg | reason=no_text
+IMG-20260922-WA0063.jpg | reason=unmatched | ocr=Rraqoli paraLite EV1502L IS 10702 TYPE II CM/L : 6200195309 BLACK SIZE: 04/08 MRP : a29.oo
+IMG-20260922-WA0064.jpg | reason=unmatched | ocr=+ YEARS 40 BLACK SIZE: 04/08 MRP : ?119.OO SOLE : EVA PACKING : 36 collection paraLite EV1
+IMG-20260922-WA0065.jpg | reason=unmatched | ocr=Rraqoq YEARS BLACK 00 Lite Para EVISOOL SIZE: 04/09 MRP ti19.oo SOLE EVA PACKING 30
+IMG-20260922-WA0066.jpg | reason=unmatched | ocr=Rraqoli paraLite EV1562C MARGIN BLACK SIZE: 06/10 MRP : a94.oo SOLE : EVA PACKING : 18 WAS
+IMG-20260922-WA0067.jpg | reason=unmatched | ocr=€0S600 6111 610019193" 00
+IMG-20260922-WA0068.jpg | reason=no_text
+IMG-20260922-WA0073.jpg | reason=unmatched | ocr=Rraqoli paraLite EV1499G BLACK SIZE: 06/10 MRP : r129.oo SOLE : EVA PACKING : 30
+IMG-20260922-WA0074.jpg | reason=unmatched | ocr=YEARS GREY SIZE: 06/10 MRP : SOLE : EVA PACKING : 30 Rraqoq@ EV1496C IS 10702 TYPE II CM/L
+IMG-20260922-WA0075.jpg | reason=unmatched | ocr=YEARS BLACK SIZE: 06/10 MRP : SOLE : EVA PACKING : 30 Rraqoq@ EV1496C IS 10702 TYPE II CM/
+IMG-20260922-WA0076.jpg | reason=unmatched | ocr=YEARS NAVY-BLUE SIZE: 06/10 MRP : 92.00 SOLE : EVA PACKING : 30 Rraqoq@ AIEV1491C
+IMG-20260922-WA0077.jpg | reason=unmatched | ocr=YEARS BLACK SIZE: 06/10 MRP : 92.00 SOLE : EVA PACKING : 30 Rraqoq@ AIEV1491C
+IMG-20260922-WA0080.jpg | reason=unmatched | ocr=PRODUCTNAME CANDY-02 SIZE : 5X8 COLOUR OPTION @ @florex_india
+IMG-20260922-WA0081.jpg | reason=unmatched | ocr=puFLO COLOUR OPTION @ @florex_india PRODUCT NAME TOKYO-OI SIZE :
+IMG-20260922-WA0082.jpg | reason=no_text
+IMG-20260922-WA0083.jpg | reason=unmatched | ocr=FLOREX Fashion that Article 2026 Size: Colour: BLACK, BLUE, MEHANDI nosoo
+IMG-20260922-WA0084.jpg | reason=unmatched | ocr=ART SABRINA 2 SIZE 5X10
+IMG-20260922-WA0085.jpg | reason=unmatched | ocr=HampER WALK IN FOR BETTER quality •caw. Article VERONICA Size: 5X8 Colour. FOLLO US
+IMG-20260922-WA0087.jpg | reason=unmatched | ocr=Article BELLA SIZE : follow us on : WALK IN FOR BETTER quality Wine Pink Scanned with OKE
+IMG-20260923-WA0042.jpg | reason=unmatched | ocr=Rraqoq@ COMFY MODEL NO. PU60024G YEARS TAN EXTRA MARGIN PRODUCT SIZE: 06/10 MRP : ?469.OO 
+IMG-20260923-WA0043.jpg | reason=unmatched | ocr=SOI-EA PURPLE SIZE : 04/09 : Q80.oo SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. PU7824L I
+IMG-20260923-WA0044.jpg | reason=unmatched | ocr=SOI-EA GRAPE SIZE : 04/09 : Q80.oo SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. PU7824L IS
+IMG-20260923-WA0045.jpg | reason=unmatched | ocr=Rraqoli SOI-EA YEARS MODEL NO. PU700025LS Insole PLUM SIZE: 04/09 MRP : 830.00 SOLE : PU P
+IMG-20260923-WA0046.jpg | reason=unmatched | ocr=Rraqoli SOI-EA YEARS MODEL NO. PU700025LS Insole BOTTLE-GREEN SIZE: 04/09 MRP : 830.00 SOL
+IMG-20260923-WA0049.jpg | reason=unmatched | ocr=Rraqo:i COMFY MODEL NO. PU60054GP BROWN EXTRA MARGIN SIZE : 06/10 MRP : 089.00 SOLE : PU P
+IMG-20260926-WA0080.jpg | reason=no_text
+IMG-20260926-WA0081.jpg | reason=no_text
+IMG-20260926-WA0082.jpg | reason=no_text
+IMG-20260926-WA0083.jpg | reason=no_text
+IMG-20260926-WA0084.jpg | reason=unmatched | ocr=ceps
+IMG-20260926-WA0118.jpg | reason=no_text
+IMG-20260927-WA0043.jpg | reason=unmatched | ocr=MODEL NO. EPUG16782 BEIGE-BROWN DENSITY SIZE : 06-10 MRP : SOLE : PU PACKING : 18
+IMG-20260930-WA0092.jpg | reason=no_text
+IMG-20260930-WA0093.jpg | reason=unmatched | ocr=GREEN SIZE: 02/05 MRP : r124.oo SOLE : EVA PACKING : 60 PAIRS aragoq + YEARS <QING :tues S
+IMG-20260930-WA0094.jpg | reason=unmatched | ocr=Rragoli 6611 SIZE MRP SOLE GREY : 06/10 : 069.00 PACKING : 24 PAIRS
+IMG-20260930-WA0095.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660008GS IS : 6721 TYPE II CM/L : 6200204280 ( Soft Insole BROWN SIZE MR
+IMG-20260930-WA0096.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660008GS IS : 6721 TYPE II CM/L : 6200204280 ( Soft Insole TAN SIZE MRP 
+IMG-20260930-WA0097.jpg | reason=unmatched | ocr=( Soft Insole BROWN SIZE MRP SOLE • 06/10 : 019.00 PACKING : 24 PAIRS Rraqoli r tex PUXP66
+IMG-20260930-WA0098.jpg | reason=unmatched | ocr=( Soft Insole TAN SIZE MRP SOLE • 06/10 : 019.00 PACKING : 24 PAIRS Rraqoli r tex PUXP6600
+IMG-20260930-WA0099.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660016G IS : 6721 TYPE 11 CM/L : 6200204280 ( Soft Insole BLACK SIZE MRP
+IMG-20260930-WA0105.jpg | reason=unmatched | ocr=Rraqoq@ COMFY MODEL NO. PU60024G YEARS METALIC-BROWN EXTRA MARGIN PRODUCT SIZE: 06/10 MRP 
+IMG-20260930-WA0106.jpg | reason=unmatched | ocr=BROWN SIZE MRP SOLE : 06/10 : 805.00 PACKING : 24 PAIRS aragoli 6798EG Tals001 Collection
+IMG-20260930-WA0107.jpg | reason=unmatched | ocr=BLACK SIZE MRP SOLE : 06/10 : 805.00 PACKING : 24 PAIRS aragoli 6798EG Tals001 Collection
+IMG-20261011-WA1233.jpg | reason=unmatched | ocr=BLACK Rraqoti SLICKERS PUXP880008CP series 049.00 SIZE: 06/10 1 MRP: SOLE : PU I PACKING :
+IMG-20261022-WA0039.jpg | reason=unmatched | ocr=BRINGS CONFIDENCE Soft Cushion Lightweight Comfort Everyday Wear ARTICLE 1032 COLOUR SEA G
+IMG-20261022-WA0040.jpg | reason=unmatched | ocr=Step COMFORT Soft Cushion Lightweight Comfort Everyday Wear ARTICLE 1037 COLOUR SEA GREEN 
+IMG-20261022-WA0041.jpg | reason=unmatched | ocr=cG37 CG-371 MRp:e 319.80 jant SIZE: 6X9 MRP•. <319/-
+IMG-20261022-WA0042.jpg | reason=no_text
+IMG-20261027-WA0076.jpg | reason=no_text
+IMG-20261027-WA0078.jpg | reason=unmatched | ocr=KWSB.
+IMG-20261027-WA0079.jpg | reason=no_text
+IMG-20261027-WA0080.jpg | reason=no_text
+IMG-20261027-WA0081.jpg | reason=no_text
+IMG-20261027-WA0082.jpg | reason=no_text
+IMG-20261027-WA0083.jpg | reason=no_text
+IMG-20261027-WA0085.jpg | reason=no_text
+IMG-20261027-WA0168.jpg | reason=no_text
+IMG-20261027-WA0171.jpg | reason=unmatched | ocr=puFLO COLOUR OPTION @florex_india PRODUCr NAME ZOYA-I SIZE : 7x4
+IMG-20261030-WA0126.jpg | reason=unmatched | ocr=HAMPER Article: Doller Size: 7x10
+IMG-20261030-WA0127.jpg | reason=unmatched | ocr=HAMPER@ COMFORT MEETS STYLE *930 HANPER CASUAL SIZE 7x10 LIGHTWEIGHT COMFORT SOFT FOOTBED 
+IMG-20261030-WA0128.jpg | reason=unmatched | ocr=ARTICLE: DOLLER SIZE:
+IMG-20261030-WA0129.jpg | reason=no_text
+IMG-20261030-WA0130.jpg | reason=unmatched | ocr=HAMPER Article Doller Size - 7x10
+IMG-20261030-WA0131.jpg | reason=unmatched | ocr=HnmPER WALK IN FOR BETTER quality Article PULSAR SIZE : 7x10 Colours Black, Mehadi, Brown
+IMG-20261030-WA0132.jpg | reason=unmatched | ocr=@HAMPER Black Brown H HAMPER 5f4(ß Article PULSAR-2 7x10 DC (Double Colour) Slipper Availa
+IMG-20261031-WA0030.jpg | reason=unmatched | ocr=Ajanta SHOES Since 1956 CG 48 BROWN BEIGE SIZE 6 x 10 MRP «319/-
+IMG-20261031-WA0055.jpg | reason=unmatched | ocr=Jackson LIGHT WEIGHT SOFT CUSHION SOLE BREATHABLE DESIGN STRONG & DURABLE O teh}b/-
+IMG-20261031-WA0056.jpg | reason=unmatched | ocr=ttt LIGHT WEIGHT SOFT CUSHION SOLE BREATHABLE DESIGN STRONG & DURABLE Net Rate O æ160/-
+IMG-20261031-WA0450.jpg | reason=unmatched | ocr=Ajanta SHOES Since 1956 CEG - 1008 SIZE : M.R.P.?.135/- ARE BOLD UNS OPPABLE B.GREEN Color
+IMG-20261031-WA0451.jpg | reason=no_text
+IMG-20261031-WA0452.jpg | reason=unmatched | ocr=cG37 CG-371 MRp:e 319.80 jant SIZE: 6X9 MRP•. <319/-
+IMG-20261031-WA0456.jpg | reason=unmatched | ocr=CEG - 1008 SIZE : M.R.P.?.135/- Ajanta SHOES ISince,1956 UNSTOPPABLE GREY •Colors
+IMG-20261031-WA0457.jpg | reason=unmatched | ocr=YOU ARE BOLD 8 UNSTOPPABLE CEG - 1008 SIZE : M.R.P.?.135/- Ajanta SHOES I Since 1956 SKY C
+IMG-20261031-WA0458.jpg | reason=unmatched | ocr=YOU ARE BOLD 8 UNSTOPPABLE CEG - 1006 SIZE : M.R.P.?.135/- Ajanta SHOES I Since 1956 GREY 
+IMG-20261031-WA0465.jpg | reason=no_text
+IMG-20261031-WA0466.jpg | reason=unmatched | ocr=actiOri CORE COMFORT. STYLE. CORE. DARK GREY ARTICLE CORE SIZE mo COLOUR DARK GREY LIGHTWE
+IMG-20261031-WA0467.jpg | reason=unmatched | ocr=äiOri CORE COMFORT. STYLE. CORE. NAVY ARTICLE CORE SIZE COLOUR NAVY LIGHTWEIGHT COMFORT MR
+IMG-20261031-WA0468.jpg | reason=no_text
+IMG-20261031-WA0469.jpg | reason=unmatched | ocr=icbi( SYEEEGY ARTICLE ELECTRA MRP. 2491- MEHNDI
+IMG-20261031-WA0470.jpg | reason=unmatched | ocr=acbifßn COLOUR D.GREY SYNERGY ARTICLE POLO MRP. 249/-
+IMG-20261031-WA0471.jpg | reason=no_text
+IMG-20261031-WA0472.jpg | reason=unmatched | ocr=acbifJn COLOUR MEHNDI SYNERGY ARTICLE CORE MRP. 280/-
+IMG-20261031-WA0473.jpg | reason=unmatched | ocr=acbif Jn COLOUR NAVY SYNERGY ARTICLE ELECTRA MRP. 249/-
+IMG-20261110-WA0050.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG 37 pwn Ajanta Ajanta ttt SOFT & FLEXIBLE DESIGN LIGHTWEIGHT C
+IMG-20261110-WA0051.jpg | reason=unmatched | ocr=Ajanta SHO ES I Since 1956 84+64 < Size: 6x10 MRP: 384/- LIGHTWEIGHT COMFORT FIT DURABLE S
+IMG-20261110-WA0053.jpg | reason=unmatched | ocr=Janta Moss GREEN SIZE 6x10 MRp <290/.
+IMG-20261111-WA0018.jpg | reason=no_text
+IMG-20261111-WA0023.jpg | reason=unmatched | ocr=oqj*oqta CG.50 1 BLACK FT-6X10 (SIZE) M.R.p. 290.00 CG 50 AntiSkW Size: o Colour: o Black 
+IMG-20261111-WA0024.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG21028 00 Colour: Olive MRP: Light Weight Comfort Flexible Anti
+IMG-20261111-WA0026.jpg | reason=unmatched | ocr=SHOES I Since 1956 oqjanie CG40 Size: 10 Colour: Aqua MRP.• U19/-
+IMG-20261111-WA0027.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 PUL9356 Light Weight Comfort Insol Flexible Anti Skid 000 Colour
+IMG-20261111-WA0028.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CEG 1004 Size: 6X10 00 Colour: MRP: B.B1ue Light Weight Comfort 
+IMG-20261111-WA0045.jpg | reason=unmatched | ocr=76546 CLR PINK SIZE 5-9 MRP 349/- SIZE: 05/09 • COLOR: PINK • MRP:34e Ife rfytfm of foot S
+IMG-20261111-WA0046.jpg | reason=unmatched | ocr=60610 CLR GRY SIZE 5-9 MRP 329/- CUBIX C 60610 SIZE: OBIOO • • MRP:349 CCubißS rfytfr gffe
+IMG-20261111-WA0048.jpg | reason=unmatched | ocr=STEP INTO EVERYDAY STYLE LIGHT WEIGHT COMFORTABLE CUSHION OURAE3LE QUALITY ANT'. sop SOLE 
+IMG-20261114-WA0067.jpg | reason=no_text
+IMG-20261114-WA0068.jpg | reason=unmatched | ocr=NEW ARRIVAL SHOES I Since 1956 ONION SIZE : 3 x 8 M.R.Pk.133/- Colors
+IMG-20261117-WA0257.jpg | reason=unmatched | ocr=BLK puFLO PRODUCT NAME TOKYO-OI SIZE : COLOUR OPTION
+IMG-20261117-WA0258.jpg | reason=unmatched | ocr=puFLOk PRODUCT NAME LOTUS-I SIZE : 5X8 BLK COLOUR OPTION @florex_india
+IMG-20261117-WA0259.jpg | reason=unmatched | ocr=puFLO PRODUCT NAME TOKYO-02 SIZE : BLK COLOUR OPTION @florex_india
+IMG-20261117-WA0260.jpg | reason=unmatched | ocr=COLOUR puFZ02 PRODUCTNAME SIZE: 7X10 11X13 IX4 5X8 , PINK O @florex_india
+IMG-20261117-WA0261.jpg | reason=unmatched | ocr=puFLOk BLK COLOUR PRODUCT NAME LOTUS-I SIZE : 5X8 WINE @florex_india
+IMG-20261117-WA0262.jpg | reason=unmatched | ocr=puFLOREX PRODUCT NAME SANDOZ-06 SIZE : 5X8 MDH COLOUR OPTION BLACK PURPLE PINK BEIGE @ @fl
+IMG-20261117-WA0263.jpg | reason=unmatched | ocr=puFLOREX PRODUCT NAME SANDOZ-07 SIZE : COPPER COLOUR OPTION @ @florex_india
+IMG-20261117-WA0264.jpg | reason=unmatched | ocr=puFLO PRODUCT NAME SOFTY-02 SIZE : 5X8 COLOUR OPTIONS
+IMG-20261117-WA0265.jpg | reason=unmatched | ocr=puFLO PRODUCT NAME SHIVANI-03 SIZE : 9XlO inlk COLOUR OPTION PINK @florex_india
+IMG-20261117-WA0266.jpg | reason=unmatched | ocr=puFLOQ PRODUCT NAME SANDOZ-03 BROWN COLOUR OPTION PURPLE @ @florex_india SIZE : 5X8 NAVY
+IMG-20261117-WA0267.jpg | reason=unmatched | ocr=puFLOR PRODUCT NAME SANDOZ-05 SIZE : 5X8 COLOUR OPTION BROWN PURPLE NAW
+IMG-20261118-WA0021.jpg | reason=unmatched | ocr=Soft Cushion 74002 CLR BRN SIZE 5-9, MRP 359/- CUBIX L 74002 SIZE: 10/12 • COLOR:BROWN • C
+IMG-20261119-WA0052.jpg | reason=no_text
+IMG-20261119-WA0053.jpg | reason=no_text
+IMG-20261119-WA0054.jpg | reason=no_text
+IMG-20261119-WA0055.jpg | reason=no_text
+IMG-20261119-WA0058.jpg | reason=no_text
+IMG-20261119-WA0060.jpg | reason=no_text
+IMG-20261119-WA0061.jpg | reason=no_text
+IMG-20261119-WA0062.jpg | reason=no_text
+IMG-20261119-WA0064.jpg | reason=no_text
+IMG-20261119-WA0065.jpg | reason=no_text
+IMG-20261119-WA0067.jpg | reason=no_text
+IMG-20261119-WA0069.jpg | reason=no_text
+IMG-20261119-WA0071.jpg | reason=no_text
+IMG-20261119-WA0073.jpg | reason=unmatched | ocr=O) tii1flOi(
+IMG-20261119-WA0074.jpg | reason=no_text
+IMG-20261119-WA0075.jpg | reason=no_text
+IMG-20261119-WA0076.jpg | reason=no_text
+IMG-20261119-WA0078.jpg | reason=no_text
+IMG-20261119-WA0079.jpg | reason=no_text
+IMG-20261119-WA0080.jpg | reason=no_text
+IMG-20261119-WA0081.jpg | reason=no_text
+IMG-20261119-WA0082.jpg | reason=unmatched | ocr=c-625
+IMG-20261119-WA0083.jpg | reason=no_text
+IMG-20261119-WA0084.jpg | reason=no_text
+IMG-20261119-WA0085.jpg | reason=no_text
+IMG-20261119-WA0087.jpg | reason=no_text
+IMG-20261119-WA0089.jpg | reason=no_text
+IMG-20261119-WA0091.jpg | reason=unmatched | ocr=c-625
+IMG-20261119-WA0093.jpg | reason=no_text
+IMG-20261119-WA0095.jpg | reason=no_text
+IMG-20261120-WA1008.jpg | reason=unmatched | ocr=VKGRIDE COLLECTION VKG-RIDE ART:. SELTOS-44 COL:. CHERRY MRP:: 219'- SIZE:- 5 rw 30VW -zsc
+IMG-20261120-WA1009.jpg | reason=unmatched | ocr=ART:- SELTos-41 OIRp•:_ GOLD SIZE:- M.qp.m 21'N •MAOE IN INDIA
+IMG-20261120-WA1010.jpg | reason=unmatched | ocr=VKGRIDE ART:- SELTOS-41 COL:- BLUE MRP:- 219'- SIZE:- 7
+IMG-20261120-WA1011.jpg | reason=unmatched | ocr=VKGRIDE@ LADIES COLLECTION VKG-RIDE ART:- SELTOS-39 COL:- BLUE MRP:- 219/- SIZE:- 5 '81.•z
+IMG-20261120-WA1012.jpg | reason=unmatched | ocr=VKGRIDE LAOIEG COLLECTION VKG-RIDE ART:- SELTOS-39 COL:- PEACOCK MRP:- 219/- SIZE:- 5 VJON
+IMG-20261120-WA1013.jpg | reason=unmatched | ocr=VKGRIDE@ VKG-RIDE ART:- SELTOS-21 COL:- GOLD MRP:- 219/- SIZE:- 5
+IMG-20261120-WA1014.jpg | reason=unmatched | ocr=sELTos-44 cov.- Y/6P. Nl 30rw -ÆOXI •aww
+IMG-20261120-WA1015.jpg | reason=unmatched | ocr=SELros14
+IMG-20261120-WA1016.jpg | reason=unmatched | ocr=SELTOS-: VOCAL for LOCAL VKGRID LADIES COLLECTION
+IMG-20261120-WA1017.jpg | reason=unmatched | ocr=SELTOSI, VOCAL for LOCAL VKGRIP€ Chy "meh
+IMG-20261120-WA1018.jpg | reason=unmatched | ocr=VKGRID€ LAMES COLLECTION VKG-RIDE ART:- SELTOS-39 COL:- CHERRY MRP:- 21 9/- SIZE:- 5 me MC
+IMG-20261120-WA1024.jpg | reason=no_text
+IMG-20261120-WA1025.jpg | reason=unmatched | ocr=VKGRIDE@ LADIES COLLECTION VKG-RIDE ART:- SELTOS-21 COL:- CHERRY MRP:- 219/- SIZE:- 5 11/1
+IMG-20261201-WA0107.jpg | reason=no_text
+IMG-20261201-WA0108.jpg | reason=no_text
+IMG-20261202-WA0141.jpg | reason=unmatched | ocr=YEARS OF LEGACY IN CRAFTSMANSHIP SHOES I Since 1956 SOFT I—pADDlNG ART NO. PUG-8Saa- a f i
+IMG-20261202-WA0144.jpg | reason=unmatched | ocr=YEARS OF LEGACY IN CRAFTSMANSHIP SHOES I Since 1956 ART NO. PUG-BS4S- 9 f in SIZE SOFT I—p
+IMG-20261202-WA0146.jpg | reason=unmatched | ocr=YEARS OF LEGACY IN CRAFTSMANSHIP SHOES I Since 1956 ART NO. PUG-BS4S-73 O f in SIZE SOFT I
+IMG-20261202-WA0196.jpg | reason=unmatched | ocr=PAIRON Kl SUNO SIZE-II X -l X 3 ART No. nn.R.p-<269.oo/-, <279.00/- PULC-1032-72 Ajanta? Y
+IMG-20261202-WA0368.jpg | reason=no_text
+IMG-20261202-WA0370.jpg | reason=unmatched | ocr="janta SHOES I Since 1956 NANO 07 Size : 09 x 01 MRP: e 129/-
+IMG-20261202-WA0371.jpg | reason=unmatched | ocr="janta SHOES I Since 1956 O/OFS LOOK 11 Size : 06 x 10 MRP :
+IMG-20261203-WA0046.jpg | reason=unmatched | ocr=Cushion 50111 CLR PURPLE SIZE 5-9 MRP 399/-
+IMG-20261203-WA0048.jpg | reason=unmatched | ocr=fe o//oo/
+IMG-20261206-WA0087.jpg | reason=unmatched | ocr=SOI-EA BLACK colour IS : 6721 TYPE II CM/L : 6400130897 MODEL NO : PU700091L 04/09 SIZE MR
+IMG-20261206-WA0088.jpg | reason=unmatched | ocr=Rraqoq SOI-EA SLWJL GREY SIZE : 04/09 MRP : 049.00 SOLE : PU PACKING : 30 PAIRS MODEL NO. 
+IMG-20261206-WA0089.jpg | reason=unmatched | ocr=Rraqoq SOI-EA MAROON SIZE : 04/09 MRP : 049.00 SOLE : PU PACKING : 30 PAIRS MODEL NO. PU70
+IMG-20261206-WA0090.jpg | reason=unmatched | ocr=SOI-EA BEIGE colour IS : 6721 TYPE II CM/L : 6400130897 MODEL NO : PU700091L 04/09 SIZE MR
+IMG-20261207-WA0284.jpg | reason=unmatched | ocr=Ife rfyffm of foot Soft Cushion 55503 CLR S.BRN SIZE 6-10 MRP 449/-
+IMG-20261207-WA0286.jpg | reason=no_text
+IMG-20261207-WA0287.jpg | reason=unmatched | ocr=Cushion 50111 CLR PURPLE SIZE 5-9 MRP 399/-
+IMG-20261207-WA0290.jpg | reason=unmatched | ocr=fe o//oo/
+IMG-20261209-WA0070.jpg | reason=unmatched | ocr=FLOREX Fashion that Article SPIN Size : 11X13, IX3, 4X5 Colour : BROWN, TAN, MEHANDI nosoo
+IMG-20261209-WA0076.jpg | reason=unmatched | ocr=Article ORRY-02 SIZE : 2X5 pvFLOREX WALK IN FOR BETTER quality White Blue Brown Mehandi fo
+IMG-20261209-WA0077.jpg | reason=unmatched | ocr=Article u-01 SIZE : 2X5 follow us on : pvFLOREX WALK IN FOR BETTER quality Mehandi Brown
+IMG-20261210-WA0037.jpg | reason=unmatched | ocr=All-Day Comfort BENEFITS 1 EXTRA SOFT 2 ANTI-SKIO 3 STYLISH 8 COMFORTABLE 4 LIGHTWEIGHT WI
+IMG-20261211-WA0027.jpg | reason=unmatched | ocr=Rraqoli SLICKERS PUXP88030GP series NAVY BLUE SIZE: 06/10 1 MRP: 049.00 SOLE: PU I PACKING
+IMG-20261211-WA0028.jpg | reason=unmatched | ocr=SLICKERS PUXP88030GP series GREY SIZE: 06/10 1 MRP: 049.00 SOLE: PU I PACKING : 24 PAIRS
+IMG-20261211-WA0029.jpg | reason=unmatched | ocr=Soft INSOLE SOI-EA PURPLE colour IS : 6721 TYPE II CM/L : 6400130897 MODEL NO : PU700105L 
+IMG-20261211-WA0030.jpg | reason=unmatched | ocr=SOI-EA CHERRY colour IS : 6721 TYPE II CM/L : 6400130897 Soft INSOLE MODEL NO : SIZE MRP S
+IMG-20261211-WA0031.jpg | reason=unmatched | ocr=Soft INSOLE SOI-EA BOTTLE GREEN colour IS : 6721 TYPE II CM/L : 6400130897 MODEL NO : PU70
+IMG-20261211-WA0032.jpg | reason=unmatched | ocr=Rraqoli SOI-EA MODEL NO. PU700089L ( Soft Insole TEAL BLUE SIZE: 04/09 IS : 6721 TYPE II M
+IMG-20261211-WA0033.jpg | reason=unmatched | ocr=Rraqoli SOI-EA MODEL NO. PU700089L ( Soft Insole CHERRY SIZE: 04/09 IS : 6721 TYPE II MRP 
+IMG-20261211-WA0034.jpg | reason=unmatched | ocr=GREY Rraqoti SLICKERS PUXP880008CP series 049.00 SIZE: 06/10 1 MRP: SOLE: PU I PACKING : 2
+IMG-20261211-WA0035.jpg | reason=unmatched | ocr=BLACK Rraqoti SLICKERS PUXP880009GP series 049.00 SIZE: 06/10 1 MRP: SOLE : PU I PACKING :
+IMG-20261211-WA0036.jpg | reason=unmatched | ocr=Rraqoti SLICKERS PUXP880009CP series jar* BLACK SIZE: 06/10 1 MRP: 049.00 SOLE : PU I PACK
+IMG-20261212-WA0268.jpg | reason=unmatched | ocr=araqo:i SOI-EA Soft nsole BROWN MODEL NO. 7731 PAISA 350 /- SIZE: 04/09 1 MRP SOLE : PU I 
+IMG-20261212-WA0269.jpg | reason=unmatched | ocr=Rraqoti SOLEA Soft Insole PURPLE MODEL NO. 7731 PAISA 350/- SIZE: 04/09 1 MRP SOLE : PU I 
+IMG-20261212-WA0270.jpg | reason=unmatched | ocr=araqoli SOL-EA Soft nsole BLACK MODEL NO. 7731 PAISA 350/- SIZE: 04/09 1 MRP SOLE : PU I P
+IMG-20261212-WA0277.jpg | reason=unmatched | ocr=Rraqoq SOLEA BEIGE SIZE : 04/09 MRP: 810.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. P
+IMG-20261212-WA0278.jpg | reason=unmatched | ocr=Rraqoq SOLEA ONION SIZE : 04/09 MRP: 810.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. P
+IMG-20261212-WA0281.jpg | reason=unmatched | ocr=Rraqoq@ PURPLE SOL EA Odel No .7960 SIZE-04/0&09/10 29.00 MRP 195/- SOLE : P! : 30 PAIRS
+IMG-20261212-WA0285.jpg | reason=unmatched | ocr=Rraqoq SOI-EA YEARS MODEL NO. 7865LS BLACK SIZE : MRP 190/- SOLE PACKIINV . OV EAIr<S
+IMG-20261212-WA0288.jpg | reason=unmatched | ocr=SOI-EA BLUE SIZE: 190/- SOLI PAC MODEL NO. 7863LS oft nsole
+IMG-20261212-WA0289.jpg | reason=unmatched | ocr=SOLEA PURPLE SIZE : 04/09 MRP : ; 190/- SOLE : PACKI' MODEL NO. 7863LS n sol
+IMG-20261212-WA0290.jpg | reason=unmatched | ocr=SOL EA MODEL NO. 7863LS G RApE SIZE: 04/09 MRP 190/- pACK.
+IMG-20261212-WA0291.jpg | reason=unmatched | ocr=Rraqoq SOI-EA YEARS MODEL NO. 7865LS MAROON SIZE: MRP 190/- SOLE PACKINO : PAIRS
+IMG-20261212-WA0292.jpg | reason=unmatched | ocr=Rraqoq SOI-EA YEARS MODEL NO. 7865LS BROWN SIZE : 190/- MRP : SOLE PACKING : 30 PAIRS
+IMG-20261212-WA0293.jpg | reason=unmatched | ocr=Rraqoq SOLEA BROWN SIZE: 04/09 MRP : 840.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. P
+IMG-20261212-WA0294.jpg | reason=unmatched | ocr=Rraqoq SOLEA TAN SIZE: 04/09 MRP : 840.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. PU7
+IMG-20261212-WA0295.jpg | reason=unmatched | ocr=Rraqoq SOLEA BROWN SIZE: 04/09 MRP : 840.00 SOLE : PU PACKING : 30 PAIRS YEARS 4K&1NG MODE
+IMG-20261212-WA0296.jpg | reason=unmatched | ocr=Rraqoq SOLEA YEARS MODEL NO. PU7754L BOTTLE-GREEN SIZE : 04/09 MRP : 810.00 SOLE : PU PACK
+IMG-20261212-WA0297.jpg | reason=unmatched | ocr=Rraqoq SOLEA BLUE SIZE: 04/09 MRP : 809.00 SOLE : PU PACKING : 30 PAIRS YEARS 4K&1NG MODEL
+IMG-20261212-WA0298.jpg | reason=unmatched | ocr=Rraqoq SOLEA plNK SIZE: 04/09 MRP : 809.00 SOLE : PU PACKING : 30 PAIRS YEARS 4K&1NG MODEL
+IMG-20261212-WA0299.jpg | reason=unmatched | ocr=Rraqoq SOLEA MAROON SIZE : 04/09 MRP : 810.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO.
+IMG-20261212-WA0300.jpg | reason=unmatched | ocr=Rraqoq SOLEA PURPLE SIZE : 04/09 MRP : 810.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO.
+IMG-20261212-WA0301.jpg | reason=unmatched | ocr=Rraqoq SOLEA YEARS MODEL NO. PU7799L Soft Insole MAROON SIZE: 04/09 MRP : 830.00 SOLE : PU
+IMG-20261212-WA0302.jpg | reason=unmatched | ocr=Rraqoq SOLEA Soft Insole PURPLE SIZE: 04/09 MRP : 619.00 SOLE : PU PACKING : 30 PAIRS YEAR
+IMG-20261212-WA0304.jpg | reason=unmatched | ocr=Rraqoq SOLEA Soft Insole MAROON SIZE: 04/09 MRP : 619.00 SOLE : PU PACKING : 30 PAIRS YEAR
+IMG-20261212-WA0305.jpg | reason=unmatched | ocr=Rraqoq SOLEA BLACK SIZE: 04/09 MRP : 840.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. P
+IMG-20261212-WA0307.jpg | reason=unmatched | ocr=Rraqoq@ MAROON SOL EA Odel No .7960 SIZE •-04108-09/10 9.00 MRP : 195/- SOLE : PU : 30 PAI
+IMG-20261212-WA0309.jpg | reason=unmatched | ocr=Rraqoli SOI-EA YEARS MODEL NO. PU700030LS CHIKOOS SIZE: 04/09 MRP : 065.00 SOLE : PU PACKI
+IMG-20261212-WA0310.jpg | reason=unmatched | ocr=Rraqoq SOI-EA YEARS MODEL NO. PU700030LS GRAPE SIZE : 04/09 MRP : 065.00 SOLE : PU PACKING
+IMG-20261212-WA0311.jpg | reason=unmatched | ocr=Rraqoli YEARS MODEL NO. PU700030LS OLIVE SIZE: 04/09 MRP : 065.00 SOLE : PU PACKING : 30 P
+IMG-20261212-WA0312.jpg | reason=unmatched | ocr=Rraqoli SOI-EA YEARS MODEL NO. PU7154XLS XL EXTRA LARGE BLACK SIZE : 04/09, 10/12 IS : 672
+IMG-20261212-WA0313.jpg | reason=unmatched | ocr=SOI-EA CHERRY SIZE : 04/09 : ?265.OO SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. 7154LS I
+IMG-20261212-WA0314.jpg | reason=unmatched | ocr=pvaalssool Collection BLUE Soft Insole SOI-EA Odel N 0.72520- SIZE: 04/08 1 MRP : 029.00 S
+IMG-20261212-WA0315.jpg | reason=unmatched | ocr=Rraqoli SOLEA MODEL NO. 7329EL PAISA BLUE SIZE: 04/09 1 MRP *279.00 SOLE : PU I PACKING : 
+IMG-20261212-WA0317.jpg | reason=unmatched | ocr=araqoq SOLEA PURPLE SIZE: 04/09 MRP : 850.00 SOLE : PU PACKING : 30 PAIRS YEARS MODEL NO. 
+IMG-20261212-WA0319.jpg | reason=unmatched | ocr=Model No. X7709 ( Soft Insole Matching sole color PINK BEIGE Size: 04/09, MRP: a39.oo Pack
+IMG-20261213-WA0028.jpg | reason=unmatched | ocr=SIZE MRP SOLE • Vertex 650006GS Soft nsole CAMEL PACKING : 24 PAIRS : 06/10 255 /-
+IMG-20261213-WA0029.jpg | reason=unmatched | ocr=ertex 650006GS son nsole JEANS-BLUE SIZE MRP SOLE : 06/10 255/- PACKING : 24 PAIRS
+IMG-20261213-WA0030.jpg | reason=unmatched | ocr=SIZE MRP SOLE Vertex 650006GS oft n sol BARN-RED PACKING : 24 PAIRS : 06/10 255/-
+IMG-20261213-WA0031.jpg | reason=unmatched | ocr=Vertex 650006GS son nsol SIZE MRP SOLE SAGE-GREEN PACKING : 24 PAIRS : 06/10 255/-
+IMG-20261213-WA0033.jpg | reason=unmatched | ocr=TAN SIZE MRP SOLE • 06/10 255/- Rraqoti e rtex 650006GS ( Soft Insole YEARS PACKING : 24 P
+IMG-20261213-WA0034.jpg | reason=unmatched | ocr=• Vertex 650006GS / son nsole BROWN-TAN SIZE MRP SOLE : 06/10 255 /- PACKING : 24 PAIRS
+IMG-20261213-WA0035.jpg | reason=unmatched | ocr=Rraqoti e rtex 650006GS ( Soft Insole BLUE SIZE MRP SOLE : 06/10 255 /- PACKING PAIRS Maxi
+IMG-20261213-WA0036.jpg | reason=unmatched | ocr=BLACK SIZE MRP SOLE : 06/10 255/- Rraqoti e rtex 650006GS ( Soft Insole YEARS PACKING : 24
+IMG-20261213-WA0039.jpg | reason=unmatched | ocr=Rraqo:i e rtex 650040GS BROWN SIZE MRP • 06/10 225 /- SOLE PACKING : 24 PAIRS Maximum Reta
+IMG-20261213-WA0041.jpg | reason=unmatched | ocr=Rraqo:i e rtex 650040GS OLIVE SIZE • 06/10 MRP 225 /- SOLE PACKING : 24 PAIRS Maximum Reta
+IMG-20261213-WA0042.jpg | reason=unmatched | ocr=Rraqo:i e rtex 650040GS TEAL BLUE SIZE MRP SOLE • 06/10 225 /- PACKING : 24 PAIRS Maximum 
+IMG-20261213-WA0043.jpg | reason=unmatched | ocr=Zagoti Vertex 650038GS : 6721 TYPE CM/L 6200204260 TEAL BLUE SIZE MRP SOLE : 06/10 225 /- 
+IMG-20261213-WA0044.jpg | reason=unmatched | ocr=Rragoli E Vertex 650038GS IS : 6721 TYPE : 6200204280 BROWN SIZE MRP SOLE : 06/10 225 /- P
+IMG-20261213-WA0045.jpg | reason=unmatched | ocr=arago:i "ZVertex 650038GS IS: 6721 TYPE : 6200204280 BLACK SIZE MRP : 06/10 225/- SOLE PAC
+IMG-20261213-WA0053.jpg | reason=unmatched | ocr=Rraqoti e r tex 650060GS Soft Insole OLIVE SIZE MRP SOLE : 06/10, 11/12 299.00 245/- YEARS
+IMG-20261213-WA0057.jpg | reason=unmatched | ocr=Rraqoti MODEL NO: 6627EG pvaalssool TAN size: 06/10 MRP: 295/-
+IMG-20261213-WA0059.jpg | reason=unmatched | ocr='h oft nsol CAMEL 06/10 SIZE MRP : *309.00 SOLE PACKING : 24 PAIRS Rraqoti Vertex PUXP6600
+IMG-20261213-WA0062.jpg | reason=unmatched | ocr=Rraqoti e rtex PUXP650104G SERIES Soft Insole BLACK-TAN SIZE MRP SOLE : 06/10 : 039.00 PAC
+IMG-20261213-WA0063.jpg | reason=unmatched | ocr=Rraqoti e rtex PUXP650104G SERIES Soft Insole BLACK-GREY SIZE MRP SOLE : 06/10 : 039.00 PA
+IMG-20261213-WA0064.jpg | reason=unmatched | ocr=erte& BROWN Rraqoti Model No. 6259EG paisa vas001f 220/- Size: 06/10 | MRP: Sole: pu I Pac
+IMG-20261213-WA0066.jpg | reason=unmatched | ocr=• Vertex PUXP650099G BLACK PACKING : 24 PAIRS SIZE SOLE : 06/10 : 029.00
+IMG-20261213-WA0067.jpg | reason=unmatched | ocr=— Vertex PUXP650100G SERIES BROWN : 06/10 SIZE : 019.00 SOLE PACKING : 24 PAIRS
+IMG-20261213-WA0068.jpg | reason=unmatched | ocr=: Vertex PUXP650099G BROWN : 06/10 SIZE MRP : 029.00 SOLE PACKING : 24 PAIRS
+IMG-20261213-WA0069.jpg | reason=unmatched | ocr=Soft Insole BLACK SIZE MRP SOLE : 06/10 : 065.00 PACKING : 24 PAIRS Rraqoti e rtex PU65009
+IMG-20261213-WA0070.jpg | reason=unmatched | ocr=Rraqoti e rtex PU650090G Soft Insole SAND SIZE MRP SOLE : 06/10 : 065.00 PACKING : 24 PAIR
+IMG-20261213-WA0071.jpg | reason=unmatched | ocr=Rraqoti e rtex PU650090G Soft Insole FOREST-GREEN SIZE MRP SOLE : 06/10 : 065.00 PACKING :
+IMG-20261213-WA0077.jpg | reason=unmatched | ocr=Soft Insole BLACK SIZE MRP SOLE : 06/10 : 080.00 PACKING : 24 PAIRS Rraqoti e rtex PU65009
+IMG-20261213-WA0079.jpg | reason=unmatched | ocr=Rraqoti NEW ARRIVAL YEARS MODEL NO. EV3330GN BLUE MRP *345.00 SIZE: 06/10 SOLE : EVA PACKI
+IMG-20261213-WA0080.jpg | reason=unmatched | ocr=Rraqoti NEW ARRIVAL YEARS MODEL NO. EV3330GN ORANGE MRP *345.00 SIZE: 06/10 SOLE : EVA PAC
+IMG-20261213-WA0081.jpg | reason=unmatched | ocr=Rraqoåmnx NEW A Q VUVAL BLACK PARACON MAX 95152 PACKING : 18 PAIRS SIZE MRP SOLE 06/10 : A
+IMG-20261213-WA0083.jpg | reason=unmatched | ocr=Soft Insole BLACK SIZE MRP SOLE : 06/10 : 039.00 Rraqoli e r tex PUXP660030GS IS 6721 TYPE
+IMG-20261213-WA0084.jpg | reason=unmatched | ocr=Rraqoti e rtex PU650093G IS : 6721 TYPE II CM/L : 6200204280 Soft Insole TAN SIZE MRP SOLE
+IMG-20261213-WA0085.jpg | reason=unmatched | ocr=Rraqoli a—Mertex PUXP660030GS IS 6721 TYPE II CM/L:6200192947 ( Soft Insole GREY SIZE MRP 
+IMG-20261213-WA0086.jpg | reason=unmatched | ocr=( Soft Insole TAN SIZE MRP SOLE : 06/10 : 039.00 Rraqoli e r tex PUXP660030GS IS 6721 TYPE
+IMG-20261213-WA0090.jpg | reason=unmatched | ocr=Rraqoli SLICKERS 8613 NAVY BLUE SIZE 06-10 MRP : SOLE : PU PACKING : 24 PAIRS
+IMG-20261213-WA0091.jpg | reason=unmatched | ocr=aragoli 6194 BROWN SIZE MRP SOLE : 06/10 Q45.oo PACKING : 24 PAIRS Maximum Retail Price de
+IMG-20261213-WA0092.jpg | reason=unmatched | ocr=SIZE MRP SOLE aragoli 6194 TAN : 06/10 Q45.oo PACKING : 24 PAIRS Maximum Retail Price decl
+IMG-20261213-WA0100.jpg | reason=unmatched | ocr=TAN SIZE MRP SOLE : 06/10 Q45.oo Rraqoq@ e rtex 650047 YEARS PACKING : 24 PAIRS Maximum Re
+IMG-20261213-WA0102.jpg | reason=unmatched | ocr=BROWN SIZE MRP SOLE • 06/10 : 830.00 Rraqoq@ e rtex PU650080G IS 6721 TYPE II CM/L : 65000
+IMG-20261213-WA0103.jpg | reason=unmatched | ocr=Soft Insole SAGE-GREEN SIZE MRP SOLE • 06/10 : Q80.oo Rraqoq@ ••"'2...S1e rtex PU650091G Y
+IMG-20261213-WA0104.jpg | reason=no_text
+IMG-20261213-WA0108.jpg | reason=unmatched | ocr=aragoli 6628 BROWN SIZE MRP SOLE : 06/10 • 820.00 PACKING : 24 PAIRS Maximum Retail Price 
+IMG-20261213-WA0110.jpg | reason=unmatched | ocr=Rraqoli 6647GG BLUE SIZE: 06/10 1 MRP *319.00 SOLE : PU I PACKING : 24 PAIRS
+IMG-20261213-WA0111.jpg | reason=unmatched | ocr=Rraqoli 6647GG BLACK SIZE: 06/10 1 MRP *319.00 SOLE : PU I PACKING : 24 PAIRS
+IMG-20261213-WA0115.jpg | reason=unmatched | ocr=Rraqo:i ertex 6727 TAN SIZE: 06/10, MRP :æ399.oo SOLE : PU I PACKING : 24 PAIRS
+IMG-20261213-WA0124.jpg | reason=unmatched | ocr=NEY/ Soft INSOLE araqoti r tex PUXP660010GS TAN SIZE: 06/10 1 309 .00 SOLE : I PACKING : 2
+IMG-20261213-WA0125.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660012G IS : 6721 TYPE II CM/L : 6200204280 ell o ( Soft Insole BLACK SI
+IMG-20261213-WA0128.jpg | reason=unmatched | ocr=Rraqoli r tex PUXP660033G IS 6721 TYPE II CM/L:6300102684 ( Soft Insole GREY SIZE MRP SOLE
+IMG-20261213-WA0131.jpg | reason=unmatched | ocr=BLUE SIZE MRP SOLE : 06/10 : Q70.oo PACKING : 24 PAIRS aragoli e rtex 650034GS Soft Insole
+IMG-20261213-WA0134.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 9280 SIZE 05 x 08 MRP 089/-
+IMG-20261213-WA0137.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG-37 BEIZE PT. NO. MRPe 319/- Ajanta CG 37 BEIZE SIZE 06 10 MRP
+IMG-20261219-WA0016.jpg | reason=unmatched | ocr=CG48 c G48/M.B11JE FT 4884 / sizea MRP: "janta MRP: 019/- Size: 06
+IMG-20261219-WA0017.jpg | reason=unmatched | ocr=62 Size: 06 CG.62/ Po.L4/ eos MRP: 019/-
+IMG-20261219-WA0019.jpg | reason=unmatched | ocr=62 Size: 06 x 10 c G -621 GREEN PO-JP/ SIZE 06 MRp: Janta +1 AOS MRP: 019/-
+IMG-20261219-WA0021.jpg | reason=unmatched | ocr=cc31 Size: 10 CG-37 \ h. PT-uo•, MRP Ajanta MRP: 019/-
+IMG-20261219-WA0022.jpg | reason=unmatched | ocr="janta SHOES I Since 1956 CG48 CC.48 \ 7Y.5017 PT.-MOI Size-07 MRPR 319.00 ÆJanta MRP.• Si
+IMG-20261219-WA0036.jpg | reason=no_text
+IMG-20261219-WA0039.jpg | reason=unmatched | ocr=Rraqoåmnx NEW A Q VUVAL Soft Insole TAN PARACON MAX 9637 PACKING : 18 PAIRS SIZE MRP SOLE 
+IMG-20261219-WA0040.jpg | reason=unmatched | ocr=Rraqoåmnx SUPER SOFT INSOLE PACKING : 18 PAIRS YEARS QRING TAN PARACON MAX 9647 SIZE MRP S
+IMG-20261219-WA0045.jpg | reason=unmatched | ocr=MODEL NO. EEVG12749 BLACK SIZE : 06-10 MRP : Q99.oo SOLE : EVA PACKING : 24
+IMG-20261219-WA0046.jpg | reason=unmatched | ocr=MODEL NO. EEVG12749 LIGHT-GREY SIZE : 06-10 MRP : Q99.oo SOLE : EVA PACKING : 24
+IMG-20261219-WA0047.jpg | reason=unmatched | ocr=MODEL NO. EEVG12749 KHAKI IS 6721 TYPE II CM/L : 6200192944 SIZE : 06-10 MRP : Q99.oo SOLE
+IMG-20261219-WA0050.jpg | reason=unmatched | ocr=ORTHOPEDIC ARCH SUPPORT ALL - DAY SUPPORT SOFT, FLEXIBLE AND ULTRA-LIGHT ON THE FEET SIZE 
+IMG-20261219-WA0051.jpg | reason=unmatched | ocr=ORTHOPEDIC ARCH SUPPORT ALL - DAY SUPPORT SOFT, FLEXIBLE AND ULTRA-LIGHT ON THE FEET SIZE 
+IMG-20261219-WA0052.jpg | reason=unmatched | ocr=BLUE DENSITY Model No : EPUG4038, EPUT4038 SIZE : 06-10 , 11-12 MRP : r660.oo, r679.oo SOL
+IMG-20261219-WA0053.jpg | reason=unmatched | ocr=GREY DENSITY Model No : EPUG16161, EPUT16161 SIZE : 06-10 , 11-12 MRP : r640.oo, r679.oo S
+IMG-20261219-WA0054.jpg | reason=unmatched | ocr=OLIVE-BEIGE DENSITY Model No : EPUG16161, EPUT16161 SIZE : 06-10 , 11-12 MRP : r640.oo, r6
+IMG-20261219-WA0055.jpg | reason=unmatched | ocr=OLIVE DENSITY Model No : EPUG16161, EPUT16161 SIZE : 06-10 , 11-12 MRP : r640.oo, r679.oo 
+IMG-20261219-WA0056.jpg | reason=no_text
+IMG-20261219-WA0058.jpg | reason=unmatched | ocr=SHOES I Since 1956 oqjanie CG40 Size: 10 Colour: Aqua MRP.• U19/-
+IMG-20261219-WA0059.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CEG 1004 Size: 6X10 00 Colour: MRP: B.B1ue Light Weight Comfort 
+IMG-20261219-WA0060.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG21028 00 Colour: Olive MRP: Light Weight Comfort Flexible Anti
+IMG-20261219-WA0061.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 PUL9356 Light Weight Comfort Insol Flexible Anti Skid 000 Colour
+IMG-20261219-WA0062.jpg | reason=unmatched | ocr=oqj*oqta CG.50 1 BLACK FT-6X10 (SIZE) M.R.p. 290.00 CG 50 AntiSkW Size: o Colour: o Black 
+IMG-20261219-WA0064.jpg | reason=no_text
+IMG-20261219-WA0065.jpg | reason=no_text
+IMG-20261219-WA0079.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 CG-37 BEIZE PT. NO. MRPe 319/- Ajanta CG 37 BEIZE SIZE 06 10 MRP
+IMG-20261219-WA0084.jpg | reason=unmatched | ocr=Ajanta SHOES I Since 1956 9280 SIZE 05 x 08 MRP 089/-
+IMG-20261220-WA0120.jpg | reason=unmatched | ocr=CCubiß@ the rfytfm of foot --8100 CLR BLK I SIZE 5-9 | MRP 389/- Soft Cushion
+IMG-20261220-WA0122.jpg | reason=unmatched | ocr=VCubiß@ Ife rfytfm of foot sxzE•.10-12 SIZE 20086 CLR GRN SIZE 5-9 MRP 329/-,
+IMG-20261221-WA0126.jpg | reason=unmatched | ocr=Ifie rfiytfiltt of foot Cubiß
+IMG-20261223-WA0450.jpg | reason=unmatched | ocr=NEWArrivaI Orange NODDY SIZE : 5X10 Aqua Blue pfLOREX ,31/4
+IMG-20261223-WA0451.jpg | reason=unmatched | ocr=NUCLEAR Aqua follow us on / puFLOREX Orange Green 27/41
+IMG-20261223-WA0452.jpg | reason=unmatched | ocr=ART : FLORIDA SIZE : puFLOREX Color : Peacock Green follow us on : Color : Orange o @ 0 00
+IMG-20261223-WA0453.jpg | reason=unmatched | ocr=COMPASS Green follow us on / puFLOREX Red Blue 2/41
+IMG-20261223-WA0454.jpg | reason=unmatched | ocr=HAMPER PREMIUM RANGE STEP INTO RUGGED COMFORT or EVERYDAY TOUGHNESS Sizes Available Crafte
+IMG-20261223-WA0455.jpg | reason=unmatched | ocr=Art- GD-07 Size- 5X8
+IMG-20261223-WA0456.jpg | reason=unmatched | ocr=000 Art- CD-29 Size-
+IMG-20261223-WA0457.jpg | reason=unmatched | ocr=GREY puFLO PRODUCT NAME JESSICA-07 SIZE : 5X8 COLOUR 01410N @florex_india
+IMG-20261223-WA0458.jpg | reason=no_text
+IMG-20261223-WA0459.jpg | reason=unmatched | ocr=BEIGE puFLOREX PRODUCT NAME JESSICA-IO SIZE : 5X8 COLOUR OPTION PINK @florex india
+IMG-20261223-WA0460.jpg | reason=unmatched | ocr=-J FLOREX Fashion that Article coco-I Size: 5X10 Colour: MEHANDI nosoo
+IMG-20261223-WA0461.jpg | reason=unmatched | ocr=Article ORRY-02 SIZE : 2X5 pvFLOREX WALK IN FOR BETTER quality White Blue Brown Mehandi fo
+IMG-20261223-WA0462.jpg | reason=unmatched | ocr=HampER WALK IN FOR BETTER quality Article GD-03 w Size: 5X8 Colour: 0000 FOLL
+IMG-20261223-WA0463.jpg | reason=unmatched | ocr=HnmpER WALK IN FOR BETTER quality UJ Article sv-33 Size: Colour: FOLLO US
+IMG-20261223-WA0464.jpg | reason=unmatched | ocr=Article GS-03 SIZE : 5X8 Col : Copper,Silver follow us on / HnmpER Copper 29
+IMG-20261223-WA0465.jpg | reason=unmatched | ocr=Article LS-33 SIZE : 6X9 us on / Green HampER Fashion that Follows you. Brown Wine LADIES 
+IMG-20261223-WA0466.jpg | reason=unmatched | ocr=Article zx-01 SIZE : 2X5 follow us on : puFLOREX WALK IN FOR BETTER quality Mehandi Brown
+IMG-20261223-WA0467.jpg | reason=unmatched | ocr=Art- JESSICA-2 Size. 5X8
+IMG-20261223-WA0468.jpg | reason=unmatched | ocr=Art- GD-27 Size- 5X8
+IMG-20261223-WA0469.jpg | reason=unmatched | ocr=Article BOSS-02 SIZE : 7X10 follow us on : HmnpER WALK IN FOR BETTER quality Brown 3/31
+IMG-20261223-WA0470.jpg | reason=unmatched | ocr=Article BIG DADDY-2 SIZE : 7X10 follow us on : puFLOREX WALK IN FOR BETTER quality Black 5
+IMG-20261223-WA0471.jpg | reason=no_text
+IMG-20261223-WA0472.jpg | reason=unmatched | ocr=ART- LS-34 SIZE- 6X9
+IMG-20261223-WA0473.jpg | reason=unmatched | ocr=wwre002 SIZE 12X4
+IMG-20261223-WA0474.jpg | reason=unmatched | ocr=Sk-08
+IMG-20261223-WA0475.jpg | reason=unmatched | ocr=ART : SR-02 SIZE: 518 Purple @OOO HampER Red Black
+IMG-20261223-WA0476.jpg | reason=unmatched | ocr=Article Gp-21 SIZE : 5X8 Moonblue IO I IOW us on HampER Peach Mehandi
+IMG-20261223-WA0477.jpg | reason=unmatched | ocr=Article SR-04 SIZE :5X8 Col : follow us on / HampER Peach Mehandi
+IMG-20261223-WA0478.jpg | reason=unmatched | ocr=ART : SV-03 SIZE: 619 I-InmpER Blue Brown
+IMG-20261223-WA0479.jpg | reason=unmatched | ocr=flexible ART. PANFHER COL. M.R.p 189/.
+IMG-20261223-WA0480.jpg | reason=unmatched | ocr=AR UNN SIZE 11X3
+IMG-20261223-WA0481.jpg | reason=unmatched | ocr=ART- Window SIZE- 7X10
+IMG-20261223-WA0482.jpg | reason=unmatched | ocr=puFLORE Article CHERRY-OI SIZE : 5X8 Col : Wine,Peacock Blue,Green Wine Blue follow us on 
+IMG-20261223-WA0483.jpg | reason=unmatched | ocr=Article SONAM-08 SIZE : 5X8 HAmPER 60 D. Peach Black follow us on /
+IMG-20261223-WA0484.jpg | reason=unmatched | ocr=SONAM - 1
+IMG-20261223-WA0485.jpg | reason=unmatched | ocr=SONAM - 5
+IMG-20261223-WA0486.jpg | reason=no_text
+IMG-20261223-WA0487.jpg | reason=unmatched | ocr=ART : GP-OI SIZE : 5K8 Black follow us on : O @ O @ O HAmPER Purple Cherry
+IMG-20261223-WA0488.jpg | reason=unmatched | ocr=HnmpER Blue Article sv-32 SIZE : 6X9 follow us on /
+IMG-20261223-WA0489.jpg | reason=unmatched | ocr=Article Moscow SIZE : Black followuson:o @ O @ O puFLOREX WALK IN FOR BETTER quality Grey 
+IMG-20261223-WA0490.jpg | reason=unmatched | ocr=Article DL-IO SIZE : 5X8 follow us on / Blue HnmpER Pink Red
+IMG-20261223-WA0491.jpg | reason=no_text
+IMG-20261223-WA0492.jpg | reason=unmatched | ocr=VOCAL 3-69 2024 With.
+IMG-20261223-WA0493.jpg | reason=unmatched | ocr=HnmpER Article MD-OI SIZE : 5X8 Cherry Hnnpa Black follow us on /
+IMG-20261223-WA0494.jpg | reason=unmatched | ocr=Article LS-II SIZE : 6X9 Moonblue follow us on / HnmpER Pink •amper Blue
+IMG-20261223-WA0495.jpg | reason=unmatched | ocr=NJ11Pfg MER • i HArnpEÜ i
+IMG-20261223-WA0496.jpg | reason=unmatched | ocr=BM-105 • Nl •avn
+IMG-20261223-WA0497.jpg | reason=unmatched | ocr=ONI Nl aavw 3M-103 2-uz.•
+IMG-20261223-WA0498.jpg | reason=unmatched | ocr=Grey/Red Black/C.Green Follow us on White/Black ath roxM EVA INJECTION NEW ARRIVAL N.Bluel
+IMG-20261223-WA0499.jpg | reason=unmatched | ocr=Cith roxM Black/Red White/C.Green L.Grey/Org. Black/D.Grey White/Black EVA INJECTION 'ARRI
+IMG-20261223-WA0500.jpg | reason=unmatched | ocr=Exclusive EN OGS ART: TIGER SIZE:41X44 White Black ath rox EVA INJECTION L.Grey D.Grey 7/2
+IMG-20261223-WA0501.jpg | reason=unmatched | ocr=Sofi Cushioning Flexible Weight AntiSkid Grooves ART 370 SIZE: PKG760 Loose Pairs 196721 C
+IMG-20261223-WA0502.jpg | reason=unmatched | ocr=athro*M ART BERLIN-2 SIZE: 36X39 White Black oeo Antiskid Lightweight Soft Cushioning FOLL
+IMG-20261223-WA0503.jpg | reason=unmatched | ocr=K-smAR Kaystar Summer Grey 10821....- sue:40x43 Black White uS ON 00 DOO
+IMG-20261223-WA0504.jpg | reason=no_text
+IMG-20261223-WA0505.jpg | reason=unmatched | ocr=APL-OI
+IMG-20261223-WA0506.jpg | reason=no_text
+IMG-20261223-WA0507.jpg | reason=no_text
+IMG-20261223-WA0508.jpg | reason=unmatched | ocr=PATLU 18*23
+IMG-20261223-WA0509.jpg | reason=no_text
+IMG-20261223-WA0510.jpg | reason=no_text
+IMG-20261223-WA0511.jpg | reason=no_text
+IMG-20261223-WA0512.jpg | reason=no_text
+IMG-20261223-WA0513.jpg | reason=unmatched | ocr=06*09
+IMG-20261223-WA0514.jpg | reason=no_text
+IMG-20261223-WA0516.jpg | reason=no_text
+IMG-20261223-WA0517.jpg | reason=no_text
+IMG-20261223-WA0518.jpg | reason=unmatched | ocr=omen Comfort Slippers Desinged for your Dally Life 0k time LOVELY SIZE PKG 5X8 198PCS GREY
+IMG-20261223-WA0519.jpg | reason=unmatched | ocr=omen Comfort Slippers Desinged for your Dally Life NAVY/RED All Weather Light Weight Comfo
+IMG-20261223-WA0520.jpg | reason=no_text
+IMG-20261223-WA0521.jpg | reason=unmatched | ocr=Butterfly : Kaystar
+IMG-20261223-WA0522.jpg | reason=no_text
+IMG-20261223-WA0523.jpg | reason=unmatched | ocr=SCAN TO JOIN US ON FACEBOOK SCAN TO JOIN US ON FACEBOOK ACORN NATURE MEETS COMFORT ACORN f
+IMG-20261223-WA0524.jpg | reason=unmatched | ocr=SLIDEEZ ARTICLE: 186 SIZE RANGE: 6-9 60 PAIRS
+IMG-20261223-WA0525.jpg | reason=no_text
+IMG-20261223-WA0526.jpg | reason=no_text
+IMG-20261223-WA0527.jpg | reason=unmatched | ocr=HampER WALK IN FOR BETTER quality •caw. Article VERONICA Size: 5X8 Colour. onoo FOLLO US
+IMG-20261223-WA0528.jpg | reason=no_text
+IMG-20261223-WA0529.jpg | reason=unmatched | ocr=f3ftcekkie Kareena-17 Mix Color Box Packing Size: 5x8 Net Rate: 80/-
+IMG-20261223-WA0530.jpg | reason=unmatched | ocr=4 pairs Mix Colored Box Packing Size: 4x5 Net Rate: *80/-
+IMG-20261223-WA0531.jpg | reason=unmatched | ocr=brawnie po$oo JALANDHAR THE ULTIMATE PREMIUM FOOTWEAR RANGE Ladies Leestar 12 pc Mix Color
+IMG-20261223-WA0532.jpg | reason=no_text
+IMG-20261223-WA0533.jpg | reason=no_text
+IMG-20261223-WA0534.jpg | reason=no_text
+IMG-20261223-WA0535.jpg | reason=no_text
+IMG-20261223-WA0536.jpg | reason=no_text
+IMG-20261223-WA0537.jpg | reason=no_text
+IMG-20261223-WA0538.jpg | reason=no_text
+IMG-20261223-WA0539.jpg | reason=no_text
+IMG-20261223-WA0540.jpg | reason=unmatched | ocr=PREMIUM RANGE
+IMG-20261223-WA0542.jpg | reason=no_text
+IMG-20261223-WA0543.jpg | reason=unmatched | ocr=02*05
+IMG-20261223-WA0544.jpg | reason=unmatched | ocr=ARRIVAL Article I NINJA Size l_41X4 Packing Box D-Grey 0000 TCR-C[TEM WALK YOUR WAY Beige 
+IMG-20261223-WA0546.jpg | reason=no_text
+IMG-20261223-WA0547.jpg | reason=unmatched | ocr=Soft Cushioning Flexible Anti-Skid ART 212 SIZE: PKG: 60 Loose Pairs Black/Red
+IMG-20261223-WA0548.jpg | reason=no_text
+IMG-20261223-WA0549.jpg | reason=no_text
+IMG-20261223-WA0550.jpg | reason=unmatched | ocr=J AFOAmTM TECHNOLOGY Airs(D1i Paon Zameen Par Hai!
+IMG-20261223-WA0551.jpg | reason=unmatched | ocr=06*09 02*05 cow Soft Cushioning Light Weight MehandilOlive IS:6721 CM/L-8100198013 SIZE: P
+IMG-20261223-WA0552.jpg | reason=unmatched | ocr=IS:6721 -8100198013 coq Soft Cushioning Light Weight MehandilOlive Black/White SIZE: PKG. 
+IMG-20261223-WA0553.jpg | reason=unmatched | ocr=Airs(Dii Paon Zameen Par Hai! AFOAmTM TECHNOLOGY article Brocq FÄUJJ Cit: BLK Size: m o
+IMG-20261223-WA0554.jpg | reason=no_text
+IMG-20261223-WA0555.jpg | reason=unmatched | ocr=UO!SSod o./fqocj *Yas jugquaylf

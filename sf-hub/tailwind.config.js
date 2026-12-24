@@ -2,7 +2,7 @@ export default {
   content: [
     "./index.html",
     "./src/**/*.{vue,js,ts,jsx,tsx}",
-    "../Frontend/src/**/*.{vue,js,ts,jsx,tsx}"
+    "../frontend/src/**/*.{vue,js,ts,jsx,tsx}"
   ],
   theme: {
     extend: {
