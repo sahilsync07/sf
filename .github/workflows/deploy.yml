@@ -1,11 +1,17 @@
-name: Build and Deploy to GitHub Pages
+name: Build and Deploy to gh-pages
 
 on:
   push:
     branches: [main]
+    paths:
+      - 'frontend/**'
+      - 'sf-hub/**'
+      - '.github/workflows/deploy.yml'
+      - '!**/*.md'
+  workflow_dispatch:
 
 permissions:
-  contents: write # Grants GITHUB_TOKEN write access
+  contents: write
 
 jobs:
   build-and-deploy:
@@ -19,22 +25,23 @@ jobs:
         with:
           node-version: "20.x"
           cache: "npm"
-          cache-dependency-path: Frontend/package-lock.json # Adjust for your lock file
+          cache-dependency-path: frontend/package-lock.json
 
       - name: Install dependencies
         run: |
-          cd Frontend
+          cd frontend
           npm install
 
       - name: Build frontend
         run: |
-          cd Frontend
+          cd frontend
           npm run build
 
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }} # Use GITHUB_TOKEN with write permissions
-          publish_dir: Frontend/dist
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: frontend/dist
           publish_branch: gh-pages
+          enable_jekyll: false
           force_orphan: true

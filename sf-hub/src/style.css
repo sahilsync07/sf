@@ -11,11 +11,18 @@ body {
   @apply bg-slate-50 text-slate-800 antialiased font-sans selection:bg-blue-500 selection:text-white;
 }
 
+/* Root app container */
 #app {
   min-height: 100vh;
   min-height: 100dvh;
 }
 
+/* ============================================
+   ANDROID-ONLY SAFE AREA STYLES
+   These only apply when running in Capacitor Android app
+   ============================================ */
+
+/* Safe Area Utilities - Android Only */
 .platform-android .safe-area-top {
   padding-top: env(safe-area-inset-top, 0px);
 }
@@ -29,6 +36,7 @@ body {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
+/* Main content offset - Android Only */
 .platform-android .main-content-offset {
   margin-top: calc(54px + env(safe-area-inset-top, 0px));
 }
@@ -38,6 +46,7 @@ body {
   }
 }
 
+/* Web fallback - no safe area adjustments */
 body:not(.platform-android) .main-content-offset {
   margin-top: 60px;
 }
@@ -47,15 +56,19 @@ body:not(.platform-android) .main-content-offset {
   }
 }
 
+/* Sticky Group Header Offset */
+/* Mobile: 54px navbar + safe-area */
 .sticky-group-header {
   top: calc(54px + env(safe-area-inset-top, 20px));
 }
+/* Desktop: 72px navbar */
 @media (min-width: 768px) {
   .sticky-group-header {
     top: 72px;
   }
 }
 
+/* Android-only elements - hidden by default, visible on Android */
 .android-only-btn {
   display: none !important;
 }
@@ -63,6 +76,8 @@ body:not(.platform-android) .main-content-offset {
   display: flex !important;
 }
 
+/* Custom Scrollbar */
+/* Custom Scrollbar - Hidden but functional */
 ::-webkit-scrollbar {
   width: 0px;
   height: 0px;
@@ -75,10 +90,12 @@ body:not(.platform-android) .main-content-offset {
   background: transparent;
 }
 
+/* For Firefox */
 html {
   scrollbar-width: none;
 }
 
+/* Utilities */
 .holographic-text {
   background: linear-gradient(to right, #2563eb, #e11d48, #2563eb);
   background-size: 200% auto;
@@ -90,8 +107,12 @@ html {
 }
 
 @keyframes shine {
-  0% { background-position: 0% center; }
-  100% { background-position: 200% center; }
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
 }
 
 .holographic-border {
@@ -110,6 +131,7 @@ html {
   animation: shine 3s linear infinite;
 }
 
+/* Transitions */
 .list-move,
 .list-enter-active,
 .list-leave-active {
@@ -124,34 +146,75 @@ html {
   position: absolute;
 }
 
+
 @media (max-width: 640px) {
-  table { @apply table-fixed; }
-  th, td { @apply px-1 py-2 text-xs; }
-  th:first-child, td:first-child { @apply w-28; }
-  th:nth-child(2), td:nth-child(2) { @apply w-16; }
-  th:nth-child(3), td:nth-child(3) { @apply w-28; }
-  .image-box { @apply w-20 h-28; }
+  table {
+    @apply table-fixed;
+  }
+
+  th,
+  td {
+    @apply px-1 py-2 text-xs;
+  }
+
+  th:first-child,
+  td:first-child {
+    @apply w-28;
+  }
+
+  th:nth-child(2),
+  td:nth-child(2) {
+    @apply w-16;
+  }
+
+  th:nth-child(3),
+  td:nth-child(3) {
+    @apply w-28;
+  }
+
+  .image-box {
+    @apply w-20 h-28;
+  }
+
+
 }
 
-.animate-marquee-left { animation: marquee-left 35s linear infinite; }
-.animate-marquee-right { animation: marquee-right 35s linear infinite; }
+
+/* Replaced by App.vue global styles for better cache persistence */
+
+/* 
+ * Infinite Marquee Animations for Horizontal Galleries
+ * These are applied to flex containers to make them scroll automatically
+ */
+.animate-marquee-left {
+  animation: marquee-left 35s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 35s linear infinite;
+}
 
 @keyframes marquee-left {
   0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+  100% { transform: translateX(-50%); } /* Scrolls half of its duplicated width */
 }
+
 @keyframes marquee-right {
-  0% { transform: translateX(-50%); }
+  0% { transform: translateX(-50%); } /* Starts half-scrolled */
   100% { transform: translateX(0%); }
 }
 
+/* Pause animations when user hovers or touches the container */
 .pause-marquee:hover,
 .pause-marquee:active,
 .pause-marquee:focus-within {
   animation-play-state: paused;
 }
 
-/* ANDROID EDGE-TO-EDGE SAFE AREA OVERRIDES (SF Hub) */
+/* ==========================================================
+   ANDROID EDGE-TO-EDGE SAFE AREA OVERRIDES (SF Hub)
+   Replaces the original app's 54px navbar gap with the Android status bar safe area
+   ========================================================== */
 .platform-android .pt-\[54px\],
 .platform-android .pt-\[74px\] {
   padding-top: env(safe-area-inset-top, 32px) !important;
@@ -170,11 +233,13 @@ html {
   }
 }
 
+/* Custom Headers */
 .platform-android .hub-topbar,
 .platform-android .az-topbar {
   padding-top: calc(16px + env(safe-area-inset-top, 32px)) !important;
 }
 
+/* Fix sticky headers leaking content underneath (Goals 3-9) */
 .platform-android .ledger-header-sticky,
 .platform-android .sr-header-sticky,
 .platform-android .st-header-sticky,
@@ -182,5 +247,90 @@ html {
 .platform-android .rc-header-sticky,
 .platform-android .ll-header-sticky,
 .platform-android .os-header-sticky {
-  background: #f8fafc !important;
+  background: #f8fafc !important; /* Tailwind slate-50 */
+}
+
+
+
+/* ============================================
+   AESTHETIC MOBILE TOAST STYLES (Bottom-Floating Glassmorphism Pill)
+   ============================================ */
+.Toastify__toast-container--bottom-right,
+.Toastify__toast-container--bottom-left,
+.Toastify__toast-container--bottom-center {
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px)) !important;
+  right: 16px !important;
+  left: auto !important;
+  max-width: 90vw !important;
+  padding: 0 !important;
+  z-index: 99999 !important;
+}
+
+@media (max-width: 640px) {
+  .Toastify__toast-container--bottom-right,
+  .Toastify__toast-container--bottom-left,
+  .Toastify__toast-container--bottom-center {
+    right: 16px !important;
+    left: 16px !important;
+    bottom: calc(75px + env(safe-area-inset-bottom, 0px)) !important; /* Above mobile bottom navigation */
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.Toastify__toast {
+  border-radius: 9999px !important; /* Pill shape */
+  padding: 8px 18px !important;
+  min-height: 40px !important;
+  font-family: inherit !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 12px 30px -4px rgba(0, 0, 0, 0.4), 0 4px 12px -2px rgba(0, 0, 0, 0.2) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  letter-spacing: 0.01em !important;
+}
+
+.Toastify__toast--default,
+.Toastify__toast--dark {
+  background: rgba(15, 23, 42, 0.92) !important;
+  color: #f8fafc !important;
+}
+
+.Toastify__toast--success {
+  background: rgba(6, 78, 59, 0.92) !important; /* Emerald */
+  border-color: rgba(52, 211, 153, 0.3) !important;
+  color: #ecfdf5 !important;
+}
+
+.Toastify__toast--info {
+  background: rgba(30, 27, 75, 0.92) !important; /* Indigo */
+  border-color: rgba(129, 140, 248, 0.3) !important;
+  color: #eef2ff !important;
+}
+
+.Toastify__toast--warning {
+  background: rgba(120, 53, 15, 0.92) !important; /* Amber */
+  border-color: rgba(251, 191, 36, 0.3) !important;
+  color: #fffbeb !important;
+}
+
+.Toastify__toast--error {
+  background: rgba(136, 19, 55, 0.92) !important; /* Rose */
+  border-color: rgba(251, 113, 133, 0.3) !important;
+  color: #fff1f2 !important;
+}
+
+.Toastify__toast-body {
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.Toastify__toast-icon {
+  width: 18px !important;
+  margin-right: 6px !important;
 }

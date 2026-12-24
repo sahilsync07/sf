@@ -8,6 +8,7 @@ import "./style.css";
 import App from '@/App.vue';
 import router from '@/router.js';
 
+// Add platform class for Android-specific CSS
 document.body.classList.add('platform-android');
 
 const app = createApp(App);
